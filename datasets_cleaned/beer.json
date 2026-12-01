@@ -18,12 +18,12 @@
     },
     "pricing": {
       "case": {
-        "total_price": 51.95,
+        "total_price": 54.95,
         "units": 30,
-        "unit_price": 1.73,
-        "cost_per_standard": 1.73,
+        "unit_price": 1.83,
+        "cost_per_standard": 1.83,
         "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 31
+        "alcohol_tax_percent": 30
       },
       "single": {
         "total_price": 4.49,
@@ -54,12 +54,12 @@
     },
     "pricing": {
       "case": {
-        "total_price": 59.95,
+        "total_price": 62.95,
         "units": 30,
-        "unit_price": 2,
-        "cost_per_standard": 2,
+        "unit_price": 2.1,
+        "cost_per_standard": 2.1,
         "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 27
+        "alcohol_tax_percent": 26
       },
       "single": {
         "total_price": 4.99,
@@ -120,7 +120,7 @@
       "standard_drinks_clean": 1,
       "vessel": "can",
       "image_url": "6076024-1.png",
-      "rating": 4.5,
+      "rating": null,
       "ibu": 11,
       "beer_style": "Lager"
     },
@@ -252,42 +252,6 @@
     }
   },
   {
-    "stockcode": "291177",
-    "properties": {
-      "name": "Shepherd Neame Bishop's Finger Ale Bottles 500mLx12",
-      "name_clean": "Shepherd Neame Bishop's Finger Ale Bottles 500mLx12",
-      "brand": "Shepherd Neame",
-      "size_ml": 500,
-      "size_clean": 500,
-      "percentage_raw": 5.2,
-      "standard_drinks_raw": 2.1,
-      "standard_drinks_clean": 2.1,
-      "vessel": "bottle",
-      "image_url": "291177-1.png",
-      "rating": 4.4,
-      "ibu": 43,
-      "beer_style": "Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 56.99,
-        "units": 12,
-        "unit_price": 4.75,
-        "cost_per_standard": 2.26,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 26
-      },
-      "single": {
-        "total_price": 7.99,
-        "units": 1,
-        "unit_price": 7.99,
-        "cost_per_standard": 3.8,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 16
-      }
-    }
-  },
-  {
     "stockcode": "706694",
     "properties": {
       "name": "Hollandia Beer Bottles 650mLx15",
@@ -356,6 +320,42 @@
         "cost_per_standard": 3.2,
         "alcohol_tax_cost": 0.6,
         "alcohol_tax_percent": 19
+      }
+    }
+  },
+  {
+    "stockcode": "291177",
+    "properties": {
+      "name": "Shepherd Neame Bishop's Finger Ale Bottles 500mLx12",
+      "name_clean": "Shepherd Neame Bishop's Finger Ale Bottles 500mLx12",
+      "brand": "Shepherd Neame",
+      "size_ml": 500,
+      "size_clean": 500,
+      "percentage_raw": 5.2,
+      "standard_drinks_raw": 2.1,
+      "standard_drinks_clean": 2.1,
+      "vessel": "bottle",
+      "image_url": "291177-1.png",
+      "rating": 4.4,
+      "ibu": 43,
+      "beer_style": "Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 56.99,
+        "units": 12,
+        "unit_price": 4.75,
+        "cost_per_standard": 2.26,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 26
+      },
+      "single": {
+        "total_price": 7.99,
+        "units": 1,
+        "unit_price": 7.99,
+        "cost_per_standard": 3.8,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 16
       }
     }
   },
@@ -512,42 +512,6 @@
     }
   },
   {
-    "stockcode": "878525",
-    "properties": {
-      "name": "Shepherd Neame India Pale Ale Bottles 500mLx8",
-      "name_clean": "Shepherd Neame IPA",
-      "brand": "Shepherd Neame",
-      "size_ml": 500,
-      "size_clean": 500,
-      "percentage_raw": 6.1,
-      "standard_drinks_raw": 2.4,
-      "standard_drinks_clean": 2.4,
-      "vessel": "bottle",
-      "image_url": "878525-1.png",
-      "rating": 4.6,
-      "ibu": 40,
-      "beer_style": "IPA"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 53.99,
-        "units": 8,
-        "unit_price": 6.75,
-        "cost_per_standard": 2.81,
-        "alcohol_tax_cost": 0.63,
-        "alcohol_tax_percent": 22
-      },
-      "single": {
-        "total_price": 8.99,
-        "units": 1,
-        "unit_price": 8.99,
-        "cost_per_standard": 3.75,
-        "alcohol_tax_cost": 0.63,
-        "alcohol_tax_percent": 17
-      }
-    }
-  },
-  {
     "stockcode": "197773",
     "properties": {
       "name": "Rugged Thumb Ginger Beer Bottle 500mLx12",
@@ -580,6 +544,42 @@
         "cost_per_standard": 5.62,
         "alcohol_tax_cost": 0.55,
         "alcohol_tax_percent": 10
+      }
+    }
+  },
+  {
+    "stockcode": "878525",
+    "properties": {
+      "name": "Shepherd Neame India Pale Ale Bottles 500mLx8",
+      "name_clean": "Shepherd Neame IPA",
+      "brand": "Shepherd Neame",
+      "size_ml": 500,
+      "size_clean": 500,
+      "percentage_raw": 6.1,
+      "standard_drinks_raw": 2.4,
+      "standard_drinks_clean": 2.4,
+      "vessel": "bottle",
+      "image_url": "878525-1.png",
+      "rating": 4.6,
+      "ibu": 40,
+      "beer_style": "IPA"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 53.99,
+        "units": 8,
+        "unit_price": 6.75,
+        "cost_per_standard": 2.81,
+        "alcohol_tax_cost": 0.63,
+        "alcohol_tax_percent": 22
+      },
+      "single": {
+        "total_price": 8.99,
+        "units": 1,
+        "unit_price": 8.99,
+        "cost_per_standard": 3.75,
+        "alcohol_tax_cost": 0.63,
+        "alcohol_tax_percent": 17
       }
     }
   },
@@ -1255,6 +1255,50 @@
     }
   },
   {
+    "stockcode": "6056278",
+    "properties": {
+      "name": "Tooheys Extra Dry Bottles 6x330mL",
+      "name_clean": "Tooheys Extra Dry",
+      "brand": "Tooheys",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.3,
+      "standard_drinks_raw": 1.1,
+      "standard_drinks_clean": 1.1,
+      "vessel": "bottle",
+      "image_url": "6056278-1.png",
+      "rating": 4.5,
+      "ibu": 14,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 48.95,
+        "units": 24,
+        "unit_price": 2.04,
+        "cost_per_standard": 1.85,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 31
+      },
+      "pack": {
+        "total_price": 20.99,
+        "units": 6,
+        "unit_price": 3.5,
+        "cost_per_standard": 3.18,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 5.99,
+        "units": 1,
+        "unit_price": 5.99,
+        "cost_per_standard": 5.45,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 11
+      }
+    }
+  },
+  {
     "stockcode": "962206",
     "properties": {
       "name": "Carlton Dry Mid 3.5% Bottles 330mLx6",
@@ -1495,50 +1539,6 @@
         "cost_per_standard": 4.58,
         "alcohol_tax_cost": 0.57,
         "alcohol_tax_percent": 12
-      }
-    }
-  },
-  {
-    "stockcode": "6056278",
-    "properties": {
-      "name": "Tooheys Extra Dry Bottles 6x330mL",
-      "name_clean": "Tooheys Extra Dry",
-      "brand": "Tooheys",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.3,
-      "standard_drinks_raw": 1.1,
-      "standard_drinks_clean": 1.1,
-      "vessel": "bottle",
-      "image_url": "6056278-1.png",
-      "rating": 4.5,
-      "ibu": 14,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 48.95,
-        "units": 24,
-        "unit_price": 2.04,
-        "cost_per_standard": 1.85,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 31
-      },
-      "pack": {
-        "total_price": 20.99,
-        "units": 6,
-        "unit_price": 3.5,
-        "cost_per_standard": 3.18,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 5.99,
-        "units": 1,
-        "unit_price": 5.99,
-        "cost_per_standard": 5.45,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 11
       }
     }
   },
@@ -2207,50 +2207,6 @@
     }
   },
   {
-    "stockcode": "6076015",
-    "properties": {
-      "name": "Heineken Lager Bottles 330mLx6",
-      "name_clean": "Heineken Lager Bottles 330mLx6",
-      "brand": "Heineken",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 5,
-      "standard_drinks_raw": 1.3,
-      "standard_drinks_clean": 1.3,
-      "vessel": "bottle",
-      "image_url": "6076015-1.png",
-      "rating": 5,
-      "ibu": 19,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 54.95,
-        "units": 24,
-        "unit_price": 2.29,
-        "cost_per_standard": 1.76,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 34
-      },
-      "pack": {
-        "total_price": 21.49,
-        "units": 6,
-        "unit_price": 3.58,
-        "cost_per_standard": 2.75,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 22
-      },
-      "single": {
-        "total_price": 5.49,
-        "units": 1,
-        "unit_price": 5.49,
-        "cost_per_standard": 4.22,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 14
-      }
-    }
-  },
-  {
     "stockcode": "907220",
     "properties": {
       "name": "Hahn Super Dry Lager Bottles 330mLx6",
@@ -2299,50 +2255,6 @@
         "cost_per_standard": 3.74,
         "alcohol_tax_cost": 0.58,
         "alcohol_tax_percent": 16
-      }
-    }
-  },
-  {
-    "stockcode": "64866",
-    "properties": {
-      "name": "Tooheys New Bottles 375mLx6",
-      "name_clean": "Tooheys New Bottles 375mLx6",
-      "brand": "Tooheys",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.6,
-      "standard_drinks_raw": 1.4,
-      "standard_drinks_clean": 1.4,
-      "vessel": "bottle",
-      "image_url": "64866-1.png",
-      "rating": 4.5,
-      "ibu": 17.9,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 48.95,
-        "units": 24,
-        "unit_price": 2.04,
-        "cost_per_standard": 1.46,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 39
-      },
-      "pack": {
-        "total_price": 21.49,
-        "units": 6,
-        "unit_price": 3.58,
-        "cost_per_standard": 2.56,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 22
-      },
-      "single": {
-        "total_price": 4.49,
-        "units": 1,
-        "unit_price": 4.49,
-        "cost_per_standard": 3.21,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 18
       }
     }
   },
@@ -2655,6 +2567,50 @@
     }
   },
   {
+    "stockcode": "64866",
+    "properties": {
+      "name": "Tooheys New Bottles 375mLx6",
+      "name_clean": "Tooheys New Bottles 375mLx6",
+      "brand": "Tooheys",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.6,
+      "standard_drinks_raw": 1.4,
+      "standard_drinks_clean": 1.4,
+      "vessel": "bottle",
+      "image_url": "64866-1.png",
+      "rating": 4.5,
+      "ibu": 17.9,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 53.95,
+        "units": 24,
+        "unit_price": 2.25,
+        "cost_per_standard": 1.61,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 35
+      },
+      "pack": {
+        "total_price": 21.49,
+        "units": 6,
+        "unit_price": 3.58,
+        "cost_per_standard": 2.56,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 22
+      },
+      "single": {
+        "total_price": 4.49,
+        "units": 1,
+        "unit_price": 4.49,
+        "cost_per_standard": 3.21,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 18
+      }
+    }
+  },
+  {
     "stockcode": "905575",
     "properties": {
       "name": "Coopers Mild Ale 3.5% Cans 375mLx6",
@@ -2717,12 +2673,12 @@
     },
     "pricing": {
       "case": {
-        "total_price": 51.95,
+        "total_price": 49.95,
         "units": 24,
-        "unit_price": 2.16,
-        "cost_per_standard": 2.16,
+        "unit_price": 2.08,
+        "cost_per_standard": 2.08,
         "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 25
+        "alcohol_tax_percent": 26
       },
       "pack": {
         "total_price": 19.49,
@@ -2875,50 +2831,6 @@
     }
   },
   {
-    "stockcode": "790813",
-    "properties": {
-      "name": "John Boston The Guardhouse Golden Ale 330mLx6",
-      "name_clean": "John Boston The Guardhouse Golden Ale 330mLx6",
-      "brand": "John Boston",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.09,
-      "standard_drinks_clean": 1.09,
-      "vessel": null,
-      "image_url": "790813-1.png",
-      "rating": 3.7,
-      "ibu": 18,
-      "beer_style": "Golden Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 55.99,
-        "units": 24,
-        "unit_price": 2.33,
-        "cost_per_standard": 2.14,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 27
-      },
-      "pack": {
-        "total_price": 21.99,
-        "units": 6,
-        "unit_price": 3.66,
-        "cost_per_standard": 3.36,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 17
-      },
-      "single": {
-        "total_price": 5.99,
-        "units": 1,
-        "unit_price": 5.99,
-        "cost_per_standard": 5.5,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 10
-      }
-    }
-  },
-  {
     "stockcode": "6078419",
     "properties": {
       "name": "Young Henrys S/Rice JPN Lager Cans 375ml",
@@ -2967,6 +2879,50 @@
         "cost_per_standard": 4.99,
         "alcohol_tax_cost": 0.58,
         "alcohol_tax_percent": 12
+      }
+    }
+  },
+  {
+    "stockcode": "790813",
+    "properties": {
+      "name": "John Boston The Guardhouse Golden Ale 330mLx6",
+      "name_clean": "John Boston The Guardhouse Golden Ale 330mLx6",
+      "brand": "John Boston",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.2,
+      "standard_drinks_raw": 1.09,
+      "standard_drinks_clean": 1.09,
+      "vessel": null,
+      "image_url": "790813-1.png",
+      "rating": 3.7,
+      "ibu": 18,
+      "beer_style": "Golden Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 55.99,
+        "units": 24,
+        "unit_price": 2.33,
+        "cost_per_standard": 2.14,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 27
+      },
+      "pack": {
+        "total_price": 21.99,
+        "units": 6,
+        "unit_price": 3.66,
+        "cost_per_standard": 3.36,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 17
+      },
+      "single": {
+        "total_price": 5.99,
+        "units": 1,
+        "unit_price": 5.99,
+        "cost_per_standard": 5.5,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 10
       }
     }
   },
@@ -3207,53 +3163,45 @@
     }
   },
   {
-    "stockcode": "238530",
+    "stockcode": "6076015",
     "properties": {
-      "name": "James Squire Lashes Pale Ale Btl 330ml",
-      "name_clean": "James Squire Lashes Pale Ale",
-      "brand": "James Squire",
+      "name": "Heineken Lager Bottles 330mLx6",
+      "name_clean": "Heineken Lager Bottles 330mLx6",
+      "brand": "Heineken",
       "size_ml": 330,
       "size_clean": 330,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.1,
-      "standard_drinks_clean": 1.1,
-      "vessel": null,
-      "image_url": "238530-1.png",
-      "rating": 4,
-      "ibu": 19.6,
-      "beer_style": "Pale Ale"
+      "percentage_raw": 5,
+      "standard_drinks_raw": 1.3,
+      "standard_drinks_clean": 1.3,
+      "vessel": "bottle",
+      "image_url": "6076015-1.png",
+      "rating": 5,
+      "ibu": 19,
+      "beer_style": "Lager"
     },
     "pricing": {
       "case": {
-        "total_price": 56.95,
+        "total_price": 54.95,
         "units": 24,
-        "unit_price": 2.37,
-        "cost_per_standard": 2.15,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 26
-      },
-      "case_special": {
-        "total_price": 54,
-        "units": 24,
-        "unit_price": 2.25,
-        "cost_per_standard": 2.05,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 27
+        "unit_price": 2.29,
+        "cost_per_standard": 1.76,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 34
       },
       "pack": {
-        "total_price": 22.99,
+        "total_price": 21.49,
         "units": 6,
-        "unit_price": 3.83,
-        "cost_per_standard": 3.48,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 16
+        "unit_price": 3.58,
+        "cost_per_standard": 2.75,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 22
       },
       "single": {
-        "total_price": 4.49,
+        "total_price": 5.49,
         "units": 1,
-        "unit_price": 4.49,
-        "cost_per_standard": 4.08,
-        "alcohol_tax_cost": 0.56,
+        "unit_price": 5.49,
+        "cost_per_standard": 4.22,
+        "alcohol_tax_cost": 0.6,
         "alcohol_tax_percent": 14
       }
     }
@@ -3277,12 +3225,12 @@
     },
     "pricing": {
       "case": {
-        "total_price": 56.95,
+        "total_price": 55.95,
         "units": 24,
-        "unit_price": 2.37,
-        "cost_per_standard": 2.37,
+        "unit_price": 2.33,
+        "cost_per_standard": 2.33,
         "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 24
+        "alcohol_tax_percent": 25
       },
       "case_special": {
         "total_price": 53,
@@ -4171,58 +4119,6 @@
     }
   },
   {
-    "stockcode": "807666",
-    "properties": {
-      "name": "Balter Captain Sensible Cans 4x4x375mL",
-      "name_clean": "Balter Captain Sensible",
-      "brand": "Balter",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 3.5,
-      "standard_drinks_raw": 1,
-      "standard_drinks_clean": 1,
-      "vessel": "can",
-      "image_url": "807666-1.png",
-      "rating": 4.5,
-      "ibu": 20,
-      "beer_style": "Pale Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 57.99,
-        "units": 16,
-        "unit_price": 3.62,
-        "cost_per_standard": 3.62,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 15
-      },
-      "pack": {
-        "total_price": 19.49,
-        "units": 4,
-        "unit_price": 4.87,
-        "cost_per_standard": 4.87,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 11
-      },
-      "pack_special": {
-        "total_price": 16,
-        "units": 4,
-        "unit_price": 4,
-        "cost_per_standard": 4,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 14
-      },
-      "single": {
-        "total_price": 5.49,
-        "units": 1,
-        "unit_price": 5.49,
-        "cost_per_standard": 5.49,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 10
-      }
-    }
-  },
-  {
     "stockcode": "231424",
     "properties": {
       "name": "Sudo Lager Can 350mLx6",
@@ -4363,6 +4259,58 @@
     }
   },
   {
+    "stockcode": "807666",
+    "properties": {
+      "name": "Balter Captain Sensible Cans 4x4x375mL",
+      "name_clean": "Balter Captain Sensible",
+      "brand": "Balter",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 3.5,
+      "standard_drinks_raw": 1,
+      "standard_drinks_clean": 1,
+      "vessel": "can",
+      "image_url": "807666-1.png",
+      "rating": 4.5,
+      "ibu": 20,
+      "beer_style": "Pale Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 57.99,
+        "units": 16,
+        "unit_price": 3.62,
+        "cost_per_standard": 3.62,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 15
+      },
+      "pack": {
+        "total_price": 19.49,
+        "units": 4,
+        "unit_price": 4.87,
+        "cost_per_standard": 4.87,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 11
+      },
+      "pack_special": {
+        "total_price": 16,
+        "units": 4,
+        "unit_price": 4,
+        "cost_per_standard": 4,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 14
+      },
+      "single": {
+        "total_price": 5.49,
+        "units": 1,
+        "unit_price": 5.49,
+        "cost_per_standard": 5.49,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 10
+      }
+    }
+  },
+  {
     "stockcode": "556347",
     "properties": {
       "name": "BentSpoke Brewing Co. Barley Griffin Pale Ale 375mL",
@@ -4451,94 +4399,6 @@
     }
   },
   {
-    "stockcode": "250859",
-    "properties": {
-      "name": "Burleigh Brewing Co Bighead No Carb Lager Can 4x4x375mL",
-      "name_clean": "Burleigh Brewing Co Bighead No Carb Lager",
-      "brand": "Burleigh Brewing Co.",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "can",
-      "image_url": "250859-1.png",
-      "rating": 4.7,
-      "ibu": 18,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 59.99,
-        "units": 16,
-        "unit_price": 3.75,
-        "cost_per_standard": 3.13,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 19
-      },
-      "pack": {
-        "total_price": 19.99,
-        "units": 4,
-        "unit_price": 5,
-        "cost_per_standard": 4.17,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 14
-      },
-      "single": {
-        "total_price": 6.39,
-        "units": 1,
-        "unit_price": 6.39,
-        "cost_per_standard": 5.33,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 11
-      }
-    }
-  },
-  {
-    "stockcode": "182464",
-    "properties": {
-      "name": "Better Beer Zero Carb Lager Can 355ml",
-      "name_clean": "Better Beer Zero Carb Lager",
-      "brand": "Better Beer",
-      "size_ml": 355,
-      "size_clean": 355,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "can",
-      "image_url": "182464-1.png",
-      "rating": 3.5,
-      "ibu": 7,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 59.95,
-        "units": 24,
-        "unit_price": 2.5,
-        "cost_per_standard": 2.08,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 26
-      },
-      "pack": {
-        "total_price": 22.49,
-        "units": 6,
-        "unit_price": 3.75,
-        "cost_per_standard": 3.13,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 4.99,
-        "units": 1,
-        "unit_price": 4.99,
-        "cost_per_standard": 4.16,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 13
-      }
-    }
-  },
-  {
     "stockcode": "155358",
     "properties": {
       "name": "Balter Eazy Hazy Cans 4x4x375mL",
@@ -4579,6 +4439,50 @@
         "cost_per_standard": 4.58,
         "alcohol_tax_cost": 0.55,
         "alcohol_tax_percent": 12
+      }
+    }
+  },
+  {
+    "stockcode": "182464",
+    "properties": {
+      "name": "Better Beer Zero Carb Lager Can 355ml",
+      "name_clean": "Better Beer Zero Carb Lager",
+      "brand": "Better Beer",
+      "size_ml": 355,
+      "size_clean": 355,
+      "percentage_raw": 4.2,
+      "standard_drinks_raw": 1.2,
+      "standard_drinks_clean": 1.2,
+      "vessel": "can",
+      "image_url": "182464-1.png",
+      "rating": null,
+      "ibu": 7,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 59.95,
+        "units": 24,
+        "unit_price": 2.5,
+        "cost_per_standard": 2.08,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 26
+      },
+      "pack": {
+        "total_price": 22.49,
+        "units": 6,
+        "unit_price": 3.75,
+        "cost_per_standard": 3.13,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 4.99,
+        "units": 1,
+        "unit_price": 4.99,
+        "cost_per_standard": 4.16,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 13
       }
     }
   },
@@ -5151,138 +5055,6 @@
     }
   },
   {
-    "stockcode": "6079724",
-    "properties": {
-      "name": "Corona Extra Lager Bottles 330mLx6",
-      "name_clean": "Corona Extra Lager Bottles 330mLx6",
-      "brand": "Corona",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.5,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "bottle",
-      "image_url": "6079724-1.png",
-      "rating": 4,
-      "ibu": null,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 58.95,
-        "units": 24,
-        "unit_price": 2.46,
-        "cost_per_standard": 2.05,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 27
-      },
-      "pack": {
-        "total_price": 21.95,
-        "units": 6,
-        "unit_price": 3.66,
-        "cost_per_standard": 3.05,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 6.99,
-        "units": 1,
-        "unit_price": 6.99,
-        "cost_per_standard": 5.83,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 10
-      }
-    }
-  },
-  {
-    "stockcode": "205776",
-    "properties": {
-      "name": "Kirin Ichiban Bottle 330mL",
-      "name_clean": "Kirin Ichiban",
-      "brand": "Kirin",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 5,
-      "standard_drinks_raw": 1.3,
-      "standard_drinks_clean": 1.3,
-      "vessel": "bottle",
-      "image_url": "205776-1.png",
-      "rating": 4,
-      "ibu": 18,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 55.95,
-        "units": 24,
-        "unit_price": 2.33,
-        "cost_per_standard": 1.79,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 34
-      },
-      "pack": {
-        "total_price": 22.49,
-        "units": 6,
-        "unit_price": 3.75,
-        "cost_per_standard": 2.88,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 21
-      },
-      "single": {
-        "total_price": 4.49,
-        "units": 1,
-        "unit_price": 4.49,
-        "cost_per_standard": 3.45,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 17
-      }
-    }
-  },
-  {
-    "stockcode": "569365",
-    "properties": {
-      "name": "Peroni Red Lager Bottle 8x3x330mL",
-      "name_clean": "Peroni Red Lager",
-      "brand": "Peroni Nastro Azzurro",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.7,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "bottle",
-      "image_url": "569365-1.png",
-      "rating": 4.6,
-      "ibu": 20,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 58.95,
-        "units": 24,
-        "unit_price": 2.46,
-        "cost_per_standard": 2.05,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 29
-      },
-      "pack": {
-        "total_price": 11.49,
-        "units": 3,
-        "unit_price": 3.83,
-        "cost_per_standard": 3.19,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 19
-      },
-      "single": {
-        "total_price": 3.99,
-        "units": 1,
-        "unit_price": 3.99,
-        "cost_per_standard": 3.33,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 18
-      }
-    }
-  },
-  {
     "stockcode": "539834",
     "properties": {
       "name": "Pure Blonde Ultra Low Carb Bottles 6x330mL",
@@ -5547,46 +5319,46 @@
     }
   },
   {
-    "stockcode": "311856",
+    "stockcode": "569365",
     "properties": {
-      "name": "Carlton Dry Mid 3.5% Cans 375mLx30",
-      "name_clean": "Carlton Dry Mid 3.5% Cans 375mLx30",
-      "brand": "Carlton Dry",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 3.5,
-      "standard_drinks_raw": 1,
-      "standard_drinks_clean": 1,
-      "vessel": "can",
-      "image_url": "311856-1.png",
-      "rating": 4.5,
-      "ibu": 8,
+      "name": "Peroni Red Lager Bottle 8x3x330mL",
+      "name_clean": "Peroni Red Lager",
+      "brand": "Peroni Nastro Azzurro",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.7,
+      "standard_drinks_raw": 1.2,
+      "standard_drinks_clean": 1.2,
+      "vessel": "bottle",
+      "image_url": "569365-1.png",
+      "rating": 4.6,
+      "ibu": 20,
       "beer_style": "Lager"
     },
     "pricing": {
       "case": {
-        "total_price": 57.95,
-        "units": 30,
-        "unit_price": 1.93,
-        "cost_per_standard": 1.93,
-        "alcohol_tax_cost": 0.54,
+        "total_price": 60.95,
+        "units": 24,
+        "unit_price": 2.54,
+        "cost_per_standard": 2.12,
+        "alcohol_tax_cost": 0.6,
         "alcohol_tax_percent": 28
       },
-      "case_special": {
-        "total_price": 56,
-        "units": 30,
-        "unit_price": 1.87,
-        "cost_per_standard": 1.87,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 29
+      "pack": {
+        "total_price": 11.49,
+        "units": 3,
+        "unit_price": 3.83,
+        "cost_per_standard": 3.19,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 19
       },
       "single": {
-        "total_price": 5.99,
+        "total_price": 3.99,
         "units": 1,
-        "unit_price": 5.99,
-        "cost_per_standard": 5.99,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 9
+        "unit_price": 3.99,
+        "cost_per_standard": 3.33,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 18
       }
     }
   },
@@ -5639,58 +5411,6 @@
         "cost_per_standard": 3.45,
         "alcohol_tax_cost": 0.59,
         "alcohol_tax_percent": 17
-      }
-    }
-  },
-  {
-    "stockcode": "67870",
-    "properties": {
-      "name": "James Boag's Premium Lager Bottles 375mLx6",
-      "name_clean": "James Boag's Premium Lager Bottles 375mLx6",
-      "brand": "James Boag's",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.6,
-      "standard_drinks_raw": 1.4,
-      "standard_drinks_clean": 1.4,
-      "vessel": "bottle",
-      "image_url": "67870-1.png",
-      "rating": 4,
-      "ibu": 16,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 61.99,
-        "units": 24,
-        "unit_price": 2.58,
-        "cost_per_standard": 1.84,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 31
-      },
-      "case_special": {
-        "total_price": 58,
-        "units": 24,
-        "unit_price": 2.42,
-        "cost_per_standard": 1.73,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 33
-      },
-      "pack": {
-        "total_price": 23.99,
-        "units": 6,
-        "unit_price": 4,
-        "cost_per_standard": 2.86,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 20
-      },
-      "single": {
-        "total_price": 5.49,
-        "units": 1,
-        "unit_price": 5.49,
-        "cost_per_standard": 3.92,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 15
       }
     }
   },
@@ -5799,6 +5519,42 @@
     }
   },
   {
+    "stockcode": "6079726",
+    "properties": {
+      "name": "Better Beer Middy Ultra Low Carb Lager Cans 355mLx30",
+      "name_clean": "Better Beer Middy Ultra Low Carb Lager Cans 355mLx30",
+      "brand": "Better Beer",
+      "size_ml": 355,
+      "size_clean": 355,
+      "percentage_raw": 3,
+      "standard_drinks_raw": 0.8,
+      "standard_drinks_clean": 0.8,
+      "vessel": "can",
+      "image_url": "6079726-1.png",
+      "rating": 5,
+      "ibu": 7,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 57.95,
+        "units": 30,
+        "unit_price": 1.93,
+        "cost_per_standard": 2.41,
+        "alcohol_tax_cost": 0.43,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 6.49,
+        "units": 1,
+        "unit_price": 6.49,
+        "cost_per_standard": 8.11,
+        "alcohol_tax_cost": 0.43,
+        "alcohol_tax_percent": 5
+      }
+    }
+  },
+  {
     "stockcode": "913723",
     "properties": {
       "name": "Travla Mid Strength Lager Cans 6X375mL",
@@ -5839,42 +5595,6 @@
         "cost_per_standard": 2.16,
         "alcohol_tax_cost": 0.52,
         "alcohol_tax_percent": 24
-      }
-    }
-  },
-  {
-    "stockcode": "6079726",
-    "properties": {
-      "name": "Better Beer Middy Ultra Low Carb Lager Cans 355mLx30",
-      "name_clean": "Better Beer Middy Ultra Low Carb Lager Cans 355mLx30",
-      "brand": "Better Beer",
-      "size_ml": 355,
-      "size_clean": 355,
-      "percentage_raw": 3,
-      "standard_drinks_raw": 0.8,
-      "standard_drinks_clean": 0.8,
-      "vessel": "can",
-      "image_url": "6079726-1.png",
-      "rating": 5,
-      "ibu": 7,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 57.95,
-        "units": 30,
-        "unit_price": 1.93,
-        "cost_per_standard": 2.41,
-        "alcohol_tax_cost": 0.43,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 6.49,
-        "units": 1,
-        "unit_price": 6.49,
-        "cost_per_standard": 8.11,
-        "alcohol_tax_cost": 0.43,
-        "alcohol_tax_percent": 5
       }
     }
   },
@@ -5949,12 +5669,12 @@
         "alcohol_tax_percent": 23
       },
       "pack": {
-        "total_price": 21.95,
+        "total_price": 20.95,
         "units": 4,
-        "unit_price": 5.49,
-        "cost_per_standard": 3.66,
+        "unit_price": 5.24,
+        "cost_per_standard": 3.49,
         "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 16
+        "alcohol_tax_percent": 17
       },
       "single": {
         "total_price": 6.49,
@@ -5963,6 +5683,42 @@
         "cost_per_standard": 4.33,
         "alcohol_tax_cost": 0.59,
         "alcohol_tax_percent": 14
+      }
+    }
+  },
+  {
+    "stockcode": "6076018",
+    "properties": {
+      "name": "Tooheys New Lager Cans 375ml",
+      "name_clean": "Tooheys New Lager",
+      "brand": "Tooheys",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.6,
+      "standard_drinks_raw": 1.4,
+      "standard_drinks_clean": 1.4,
+      "vessel": "can",
+      "image_url": "6076018-1.png",
+      "rating": 4.7,
+      "ibu": 17,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 61.95,
+        "units": 30,
+        "unit_price": 2.07,
+        "cost_per_standard": 1.48,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 39
+      },
+      "single": {
+        "total_price": 5.49,
+        "units": 1,
+        "unit_price": 5.49,
+        "cost_per_standard": 3.92,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 15
       }
     }
   },
@@ -6007,6 +5763,50 @@
         "cost_per_standard": 3.74,
         "alcohol_tax_cost": 0.58,
         "alcohol_tax_percent": 16
+      }
+    }
+  },
+  {
+    "stockcode": "13470",
+    "properties": {
+      "name": "Carlton Draught Cans 375mL",
+      "name_clean": "Carlton Draught",
+      "brand": "Carlton Draught",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.6,
+      "standard_drinks_raw": 1.4,
+      "standard_drinks_clean": 1.4,
+      "vessel": "can",
+      "image_url": "13470-1.png",
+      "rating": 4.5,
+      "ibu": 26,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 61.95,
+        "units": 24,
+        "unit_price": 2.58,
+        "cost_per_standard": 1.84,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 31
+      },
+      "pack": {
+        "total_price": 21.49,
+        "units": 6,
+        "unit_price": 3.58,
+        "cost_per_standard": 2.56,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 22
+      },
+      "single": {
+        "total_price": 4.49,
+        "units": 1,
+        "unit_price": 4.49,
+        "cost_per_standard": 3.21,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 18
       }
     }
   },
@@ -6063,50 +5863,6 @@
     }
   },
   {
-    "stockcode": "13470",
-    "properties": {
-      "name": "Carlton Draught Cans 375mL",
-      "name_clean": "Carlton Draught",
-      "brand": "Carlton Draught",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.6,
-      "standard_drinks_raw": 1.4,
-      "standard_drinks_clean": 1.4,
-      "vessel": "can",
-      "image_url": "13470-1.png",
-      "rating": 4.5,
-      "ibu": 26,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 61.95,
-        "units": 24,
-        "unit_price": 2.58,
-        "cost_per_standard": 1.84,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 31
-      },
-      "pack": {
-        "total_price": 21.49,
-        "units": 6,
-        "unit_price": 3.58,
-        "cost_per_standard": 2.56,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 22
-      },
-      "single": {
-        "total_price": 4.49,
-        "units": 1,
-        "unit_price": 4.49,
-        "cost_per_standard": 3.21,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 18
-      }
-    }
-  },
-  {
     "stockcode": "709123",
     "properties": {
       "name": "Sapporo Premium Lager Bottles 6x355mL",
@@ -6147,58 +5903,6 @@
         "cost_per_standard": 3.21,
         "alcohol_tax_cost": 0.6,
         "alcohol_tax_percent": 19
-      }
-    }
-  },
-  {
-    "stockcode": "6074250",
-    "properties": {
-      "name": "Pirate Life Brewing Nitro Draught Stout Cans 404mLx4",
-      "name_clean": "Pirate Life Brewing Nitro Draught Stout Cans 404mLx4",
-      "brand": "Pirate Life Brewing",
-      "size_ml": 404,
-      "size_clean": 404,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.3,
-      "standard_drinks_clean": 1.3,
-      "vessel": "can",
-      "image_url": "6074250-1.png",
-      "rating": 4,
-      "ibu": null,
-      "beer_style": "Stout"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 63.99,
-        "units": 16,
-        "unit_price": 4,
-        "cost_per_standard": 3.08,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 19
-      },
-      "pack": {
-        "total_price": 21.99,
-        "units": 4,
-        "unit_price": 5.5,
-        "cost_per_standard": 4.23,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 14
-      },
-      "pack_special": {
-        "total_price": 17,
-        "units": 4,
-        "unit_price": 4.25,
-        "cost_per_standard": 3.27,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 6.99,
-        "units": 1,
-        "unit_price": 6.99,
-        "cost_per_standard": 5.38,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 11
       }
     }
   },
@@ -6251,6 +5955,58 @@
         "cost_per_standard": 3.79,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 16
+      }
+    }
+  },
+  {
+    "stockcode": "6074250",
+    "properties": {
+      "name": "Pirate Life Brewing Nitro Draught Stout Cans 404mLx4",
+      "name_clean": "Pirate Life Brewing Nitro Draught Stout Cans 404mLx4",
+      "brand": "Pirate Life Brewing",
+      "size_ml": 404,
+      "size_clean": 404,
+      "percentage_raw": 4.2,
+      "standard_drinks_raw": 1.3,
+      "standard_drinks_clean": 1.3,
+      "vessel": "can",
+      "image_url": "6074250-1.png",
+      "rating": 4,
+      "ibu": null,
+      "beer_style": "Stout"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 63.99,
+        "units": 16,
+        "unit_price": 4,
+        "cost_per_standard": 3.08,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 19
+      },
+      "pack": {
+        "total_price": 21.99,
+        "units": 4,
+        "unit_price": 5.5,
+        "cost_per_standard": 4.23,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 14
+      },
+      "pack_special": {
+        "total_price": 17,
+        "units": 4,
+        "unit_price": 4.25,
+        "cost_per_standard": 3.27,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 6.99,
+        "units": 1,
+        "unit_price": 6.99,
+        "cost_per_standard": 5.38,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 11
       }
     }
   },
@@ -6343,6 +6099,50 @@
     }
   },
   {
+    "stockcode": "198130",
+    "properties": {
+      "name": "Better Beer Zero Carb Lager Bottle 6x330ml",
+      "name_clean": "Better Beer Zero Carb Lager",
+      "brand": "Better Beer",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.2,
+      "standard_drinks_raw": 1.1,
+      "standard_drinks_clean": 1.1,
+      "vessel": "bottle",
+      "image_url": "198130-1.png",
+      "rating": 4.4,
+      "ibu": 7,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 63.99,
+        "units": 24,
+        "unit_price": 2.67,
+        "cost_per_standard": 2.43,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 23
+      },
+      "pack": {
+        "total_price": 21.99,
+        "units": 6,
+        "unit_price": 3.66,
+        "cost_per_standard": 3.33,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 17
+      },
+      "single": {
+        "total_price": 5.09,
+        "units": 1,
+        "unit_price": 5.09,
+        "cost_per_standard": 4.63,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 12
+      }
+    }
+  },
+  {
     "stockcode": "601575",
     "properties": {
       "name": "Furphy Refreshing Ale Cans 375mL",
@@ -6405,12 +6205,12 @@
     },
     "pricing": {
       "case": {
-        "total_price": 54.95,
+        "total_price": 49.95,
         "units": 24,
-        "unit_price": 2.29,
-        "cost_per_standard": 1.64,
+        "unit_price": 2.08,
+        "cost_per_standard": 1.49,
         "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 35
+        "alcohol_tax_percent": 38
       },
       "pack": {
         "total_price": 24.99,
@@ -6631,42 +6431,6 @@
     }
   },
   {
-    "stockcode": "6076018",
-    "properties": {
-      "name": "Tooheys New Lager Cans 375ml",
-      "name_clean": "Tooheys New Lager",
-      "brand": "Tooheys",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.6,
-      "standard_drinks_raw": 1.4,
-      "standard_drinks_clean": 1.4,
-      "vessel": "can",
-      "image_url": "6076018-1.png",
-      "rating": 4.7,
-      "ibu": 17,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 61.95,
-        "units": 30,
-        "unit_price": 2.07,
-        "cost_per_standard": 1.48,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 39
-      },
-      "single": {
-        "total_price": 5.49,
-        "units": 1,
-        "unit_price": 5.49,
-        "cost_per_standard": 3.92,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 15
-      }
-    }
-  },
-  {
     "stockcode": "334651",
     "properties": {
       "name": "XXXX Summer Bright Lager Bottles 6x330ml",
@@ -6707,6 +6471,58 @@
         "cost_per_standard": 2.94,
         "alcohol_tax_cost": 0.55,
         "alcohol_tax_percent": 19
+      }
+    }
+  },
+  {
+    "stockcode": "67870",
+    "properties": {
+      "name": "James Boag's Premium Lager Bottles 375mLx6",
+      "name_clean": "James Boag's Premium Lager Bottles 375mLx6",
+      "brand": "James Boag's",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.6,
+      "standard_drinks_raw": 1.4,
+      "standard_drinks_clean": 1.4,
+      "vessel": "bottle",
+      "image_url": "67870-1.png",
+      "rating": 4,
+      "ibu": 16,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 61.99,
+        "units": 24,
+        "unit_price": 2.58,
+        "cost_per_standard": 1.84,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 31
+      },
+      "case_special": {
+        "total_price": 58,
+        "units": 24,
+        "unit_price": 2.42,
+        "cost_per_standard": 1.73,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 33
+      },
+      "pack": {
+        "total_price": 23.99,
+        "units": 6,
+        "unit_price": 4,
+        "cost_per_standard": 2.86,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 20
+      },
+      "single": {
+        "total_price": 5.49,
+        "units": 1,
+        "unit_price": 5.49,
+        "cost_per_standard": 3.92,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 15
       }
     }
   },
@@ -6759,94 +6575,6 @@
         "cost_per_standard": 4.61,
         "alcohol_tax_cost": 0.6,
         "alcohol_tax_percent": 13
-      }
-    }
-  },
-  {
-    "stockcode": "357480",
-    "properties": {
-      "name": "Corona Extra Beer Bottles 355mLx6",
-      "name_clean": "Corona Extra Beer Bottles 355mLx6",
-      "brand": "Corona",
-      "size_ml": 355,
-      "size_clean": 355,
-      "percentage_raw": 4.5,
-      "standard_drinks_raw": 1.3,
-      "standard_drinks_clean": 1.3,
-      "vessel": "bottle",
-      "image_url": "357480-1.png",
-      "rating": 3,
-      "ibu": 18,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 64.99,
-        "units": 24,
-        "unit_price": 2.71,
-        "cost_per_standard": 2.08,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 27
-      },
-      "pack": {
-        "total_price": 21.95,
-        "units": 6,
-        "unit_price": 3.66,
-        "cost_per_standard": 2.82,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 20
-      },
-      "single": {
-        "total_price": 5.49,
-        "units": 1,
-        "unit_price": 5.49,
-        "cost_per_standard": 4.22,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 13
-      }
-    }
-  },
-  {
-    "stockcode": "198130",
-    "properties": {
-      "name": "Better Beer Zero Carb Lager Bottle 6x330ml",
-      "name_clean": "Better Beer Zero Carb Lager",
-      "brand": "Better Beer",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.1,
-      "standard_drinks_clean": 1.1,
-      "vessel": "bottle",
-      "image_url": "198130-1.png",
-      "rating": 4.4,
-      "ibu": 7,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 63.99,
-        "units": 24,
-        "unit_price": 2.67,
-        "cost_per_standard": 2.43,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 23
-      },
-      "pack": {
-        "total_price": 21.99,
-        "units": 6,
-        "unit_price": 3.66,
-        "cost_per_standard": 3.33,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 17
-      },
-      "single": {
-        "total_price": 5.09,
-        "units": 1,
-        "unit_price": 5.09,
-        "cost_per_standard": 4.63,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 12
       }
     }
   },
@@ -7283,7 +7011,7 @@
       "standard_drinks_clean": 1,
       "vessel": "can",
       "image_url": "6076023-1.png",
-      "rating": 4,
+      "rating": null,
       "ibu": 11,
       "beer_style": "Lager"
     },
@@ -7311,6 +7039,94 @@
         "cost_per_standard": 5.49,
         "alcohol_tax_cost": 0.54,
         "alcohol_tax_percent": 10
+      }
+    }
+  },
+  {
+    "stockcode": "311856",
+    "properties": {
+      "name": "Carlton Dry Mid 3.5% Cans 375mLx30",
+      "name_clean": "Carlton Dry Mid 3.5% Cans 375mLx30",
+      "brand": "Carlton Dry",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 3.5,
+      "standard_drinks_raw": 1,
+      "standard_drinks_clean": 1,
+      "vessel": "can",
+      "image_url": "311856-1.png",
+      "rating": 4.5,
+      "ibu": 8,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 57.95,
+        "units": 30,
+        "unit_price": 1.93,
+        "cost_per_standard": 1.93,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 28
+      },
+      "case_special": {
+        "total_price": 56,
+        "units": 30,
+        "unit_price": 1.87,
+        "cost_per_standard": 1.87,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 29
+      },
+      "single": {
+        "total_price": 5.99,
+        "units": 1,
+        "unit_price": 5.99,
+        "cost_per_standard": 5.99,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 9
+      }
+    }
+  },
+  {
+    "stockcode": "238530",
+    "properties": {
+      "name": "James Squire Lashes Pale Ale Btl 330ml",
+      "name_clean": "James Squire Lashes Pale Ale",
+      "brand": "James Squire",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.2,
+      "standard_drinks_raw": 1.1,
+      "standard_drinks_clean": 1.1,
+      "vessel": null,
+      "image_url": "238530-1.png",
+      "rating": 4,
+      "ibu": 19.6,
+      "beer_style": "Pale Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 56.95,
+        "units": 24,
+        "unit_price": 2.37,
+        "cost_per_standard": 2.15,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 26
+      },
+      "pack": {
+        "total_price": 22.99,
+        "units": 6,
+        "unit_price": 3.83,
+        "cost_per_standard": 3.48,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 16
+      },
+      "single": {
+        "total_price": 4.49,
+        "units": 1,
+        "unit_price": 4.49,
+        "cost_per_standard": 4.08,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 14
       }
     }
   },
@@ -7471,6 +7287,50 @@
     }
   },
   {
+    "stockcode": "683440",
+    "properties": {
+      "name": "Coopers Pacific Pale Ale Cans 6x375mL",
+      "name_clean": "Coopers Pacific Pale Ale",
+      "brand": "Coopers",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.2,
+      "standard_drinks_raw": 1.2,
+      "standard_drinks_clean": 1.2,
+      "vessel": "can",
+      "image_url": "683440-1.png",
+      "rating": 4.2,
+      "ibu": 27,
+      "beer_style": "Summer Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 63,
+        "units": 24,
+        "unit_price": 2.63,
+        "cost_per_standard": 2.19,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 26
+      },
+      "pack": {
+        "total_price": 22.49,
+        "units": 6,
+        "unit_price": 3.75,
+        "cost_per_standard": 3.13,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 19
+      },
+      "single": {
+        "total_price": 4.49,
+        "units": 1,
+        "unit_price": 4.49,
+        "cost_per_standard": 3.74,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 16
+      }
+    }
+  },
+  {
     "stockcode": "203313",
     "properties": {
       "name": "John Boston XPA Can 375mLx4",
@@ -7540,14 +7400,6 @@
         "alcohol_tax_cost": 0.56,
         "alcohol_tax_percent": 25
       },
-      "case_special": {
-        "total_price": 56,
-        "units": 24,
-        "unit_price": 2.33,
-        "cost_per_standard": 2.12,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 26
-      },
       "pack": {
         "total_price": 21.49,
         "units": 6,
@@ -7613,50 +7465,6 @@
         "units": 6,
         "unit_price": 3.58,
         "cost_per_standard": 2.98,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 19
-      },
-      "single": {
-        "total_price": 4.49,
-        "units": 1,
-        "unit_price": 4.49,
-        "cost_per_standard": 3.74,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 16
-      }
-    }
-  },
-  {
-    "stockcode": "683440",
-    "properties": {
-      "name": "Coopers Pacific Pale Ale Cans 6x375mL",
-      "name_clean": "Coopers Pacific Pale Ale",
-      "brand": "Coopers",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "can",
-      "image_url": "683440-1.png",
-      "rating": 4.2,
-      "ibu": 27,
-      "beer_style": "Summer Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 63,
-        "units": 24,
-        "unit_price": 2.63,
-        "cost_per_standard": 2.19,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 26
-      },
-      "pack": {
-        "total_price": 22.49,
-        "units": 6,
-        "unit_price": 3.75,
-        "cost_per_standard": 3.13,
         "alcohol_tax_cost": 0.58,
         "alcohol_tax_percent": 19
       },
@@ -7799,6 +7607,102 @@
         "cost_per_standard": 4.13,
         "alcohol_tax_cost": 0.59,
         "alcohol_tax_percent": 14
+      }
+    }
+  },
+  {
+    "stockcode": "6079724",
+    "properties": {
+      "name": "Corona Extra Lager Bottles 330mLx6",
+      "name_clean": "Corona Extra Lager Bottles 330mLx6",
+      "brand": "Corona",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.5,
+      "standard_drinks_raw": 1.2,
+      "standard_drinks_clean": 1.2,
+      "vessel": "bottle",
+      "image_url": "6079724-1.png",
+      "rating": 4,
+      "ibu": null,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 58.95,
+        "units": 24,
+        "unit_price": 2.46,
+        "cost_per_standard": 2.05,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 27
+      },
+      "pack": {
+        "total_price": 21.95,
+        "units": 6,
+        "unit_price": 3.66,
+        "cost_per_standard": 3.05,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 6.99,
+        "units": 1,
+        "unit_price": 6.99,
+        "cost_per_standard": 5.83,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 10
+      }
+    }
+  },
+  {
+    "stockcode": "913828",
+    "properties": {
+      "name": "Estrella Damm Lager Bottle 330mL",
+      "name_clean": "Estrella Damm Lager",
+      "brand": "Estrella Damm",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.6,
+      "standard_drinks_raw": 1.2,
+      "standard_drinks_clean": 1.2,
+      "vessel": "bottle",
+      "image_url": "913828-1.png",
+      "rating": 4.6,
+      "ibu": null,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 66.99,
+        "units": 24,
+        "unit_price": 2.79,
+        "cost_per_standard": 2.33,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 25
+      },
+      "case_special": {
+        "total_price": 53,
+        "units": 24,
+        "unit_price": 2.21,
+        "cost_per_standard": 1.84,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 32
+      },
+      "pack": {
+        "total_price": 24.99,
+        "units": 6,
+        "unit_price": 4.17,
+        "cost_per_standard": 3.48,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 17
+      },
+      "single": {
+        "total_price": 5.99,
+        "units": 1,
+        "unit_price": 5.99,
+        "cost_per_standard": 4.99,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 12
       }
     }
   },
@@ -7959,42 +7863,6 @@
     }
   },
   {
-    "stockcode": "326035",
-    "properties": {
-      "name": "Tsingtao Premium Lager Bottles 640mL",
-      "name_clean": "Tsingtao Premium Lager",
-      "brand": "Tsingtao",
-      "size_ml": 640,
-      "size_clean": 640,
-      "percentage_raw": 4.5,
-      "standard_drinks_raw": 2.3,
-      "standard_drinks_clean": 2.3,
-      "vessel": "bottle",
-      "image_url": "326035-1.png",
-      "rating": 4,
-      "ibu": 19,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 64.99,
-        "units": 12,
-        "unit_price": 5.42,
-        "cost_per_standard": 2.36,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 24
-      },
-      "single": {
-        "total_price": 6.99,
-        "units": 1,
-        "unit_price": 6.99,
-        "cost_per_standard": 3.04,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 19
-      }
-    }
-  },
-  {
     "stockcode": "6079331",
     "properties": {
       "name": "Mountain Culture Juice Trip Neon Splice Cans 355mLx4",
@@ -8047,6 +7915,42 @@
     }
   },
   {
+    "stockcode": "326035",
+    "properties": {
+      "name": "Tsingtao Premium Lager Bottles 640mL",
+      "name_clean": "Tsingtao Premium Lager",
+      "brand": "Tsingtao",
+      "size_ml": 640,
+      "size_clean": 640,
+      "percentage_raw": 4.5,
+      "standard_drinks_raw": 2.3,
+      "standard_drinks_clean": 2.3,
+      "vessel": "bottle",
+      "image_url": "326035-1.png",
+      "rating": 4,
+      "ibu": 19,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 64.99,
+        "units": 12,
+        "unit_price": 5.42,
+        "cost_per_standard": 2.36,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 24
+      },
+      "single": {
+        "total_price": 6.99,
+        "units": 1,
+        "unit_price": 6.99,
+        "cost_per_standard": 3.04,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 19
+      }
+    }
+  },
+  {
     "stockcode": "6097291",
     "properties": {
       "name": "Philter American XPA 4x4x375mL",
@@ -8087,58 +7991,6 @@
         "cost_per_standard": 4.64,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 13
-      }
-    }
-  },
-  {
-    "stockcode": "913828",
-    "properties": {
-      "name": "Estrella Damm Lager Bottle 330mL",
-      "name_clean": "Estrella Damm Lager",
-      "brand": "Estrella Damm",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.6,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "bottle",
-      "image_url": "913828-1.png",
-      "rating": 4.6,
-      "ibu": null,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 66.99,
-        "units": 24,
-        "unit_price": 2.79,
-        "cost_per_standard": 2.33,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 25
-      },
-      "case_special": {
-        "total_price": 53,
-        "units": 24,
-        "unit_price": 2.21,
-        "cost_per_standard": 1.84,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 32
-      },
-      "pack": {
-        "total_price": 24.99,
-        "units": 6,
-        "unit_price": 4.17,
-        "cost_per_standard": 3.48,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 17
-      },
-      "single": {
-        "total_price": 5.99,
-        "units": 1,
-        "unit_price": 5.99,
-        "cost_per_standard": 4.99,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 12
       }
     }
   },
@@ -8195,58 +8047,6 @@
     }
   },
   {
-    "stockcode": "916901",
-    "properties": {
-      "name": "Oettinger Pils Cans 500mLx6",
-      "name_clean": "Oettinger Pils Cans 500mLx6",
-      "brand": "Oettinger",
-      "size_ml": 500,
-      "size_clean": 500,
-      "percentage_raw": 4.7,
-      "standard_drinks_raw": 1.85,
-      "standard_drinks_clean": 1.85,
-      "vessel": "can",
-      "image_url": "916901-1.png",
-      "rating": 4.4,
-      "ibu": 26,
-      "beer_style": "Pilsner"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 67.99,
-        "units": 24,
-        "unit_price": 2.83,
-        "cost_per_standard": 1.53,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 39
-      },
-      "case_special": {
-        "total_price": 65,
-        "units": 24,
-        "unit_price": 2.71,
-        "cost_per_standard": 1.46,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 40
-      },
-      "pack": {
-        "total_price": 28.49,
-        "units": 6,
-        "unit_price": 4.75,
-        "cost_per_standard": 2.57,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 23
-      },
-      "single": {
-        "total_price": 5.99,
-        "units": 1,
-        "unit_price": 5.99,
-        "cost_per_standard": 3.24,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 18
-      }
-    }
-  },
-  {
     "stockcode": "108682",
     "properties": {
       "name": "Cascade Premium Light Bottle 6x375mL",
@@ -8287,6 +8087,50 @@
         "cost_per_standard": 7.13,
         "alcohol_tax_cost": 0.35,
         "alcohol_tax_percent": 5
+      }
+    }
+  },
+  {
+    "stockcode": "310996",
+    "properties": {
+      "name": "Balter Cerveza Bottles 355mL",
+      "name_clean": "Balter Cerveza",
+      "brand": "Balter",
+      "size_ml": 355,
+      "size_clean": 355,
+      "percentage_raw": 4,
+      "standard_drinks_raw": 1.1,
+      "standard_drinks_clean": 1.1,
+      "vessel": "bottle",
+      "image_url": "310996-1.png",
+      "rating": 4.3,
+      "ibu": 20,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 59.95,
+        "units": 24,
+        "unit_price": 2.5,
+        "cost_per_standard": 2.27,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 25
+      },
+      "pack": {
+        "total_price": 20.49,
+        "units": 6,
+        "unit_price": 3.41,
+        "cost_per_standard": 3.1,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 4.49,
+        "units": 1,
+        "unit_price": 4.49,
+        "cost_per_standard": 4.08,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 14
       }
     }
   },
@@ -8339,50 +8183,6 @@
         "cost_per_standard": 4.64,
         "alcohol_tax_cost": 0.59,
         "alcohol_tax_percent": 13
-      }
-    }
-  },
-  {
-    "stockcode": "310996",
-    "properties": {
-      "name": "Balter Cerveza Bottles 355mL",
-      "name_clean": "Balter Cerveza",
-      "brand": "Balter",
-      "size_ml": 355,
-      "size_clean": 355,
-      "percentage_raw": 4,
-      "standard_drinks_raw": 1.1,
-      "standard_drinks_clean": 1.1,
-      "vessel": "bottle",
-      "image_url": "310996-1.png",
-      "rating": 4.3,
-      "ibu": 20,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 59.95,
-        "units": 24,
-        "unit_price": 2.5,
-        "cost_per_standard": 2.27,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 25
-      },
-      "pack": {
-        "total_price": 20.49,
-        "units": 6,
-        "unit_price": 3.41,
-        "cost_per_standard": 3.1,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 4.49,
-        "units": 1,
-        "unit_price": 4.49,
-        "cost_per_standard": 4.08,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 14
       }
     }
   },
@@ -8475,50 +8275,6 @@
     }
   },
   {
-    "stockcode": "6004344",
-    "properties": {
-      "name": "Little Creatures Juicy XPA Cans 375mL",
-      "name_clean": "Little Creatures Juicy XPA",
-      "brand": "Little Creatures",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.6,
-      "standard_drinks_raw": 1.4,
-      "standard_drinks_clean": 1.4,
-      "vessel": "can",
-      "image_url": "6004344-1.png",
-      "rating": 5,
-      "ibu": 20,
-      "beer_style": "XPA"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 67.99,
-        "units": 16,
-        "unit_price": 4.25,
-        "cost_per_standard": 3.04,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 19
-      },
-      "pack": {
-        "total_price": 21.99,
-        "units": 4,
-        "unit_price": 5.5,
-        "cost_per_standard": 3.93,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 15
-      },
-      "single": {
-        "total_price": 6.49,
-        "units": 1,
-        "unit_price": 6.49,
-        "cost_per_standard": 4.64,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 12
-      }
-    }
-  },
-  {
     "stockcode": "6087032",
     "properties": {
       "name": "Travla Australian Hrd Shndy Cans 4x4x375mL",
@@ -8563,6 +8319,102 @@
     }
   },
   {
+    "stockcode": "6004344",
+    "properties": {
+      "name": "Little Creatures Juicy XPA Cans 375mL",
+      "name_clean": "Little Creatures Juicy XPA",
+      "brand": "Little Creatures",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.6,
+      "standard_drinks_raw": 1.4,
+      "standard_drinks_clean": 1.4,
+      "vessel": "can",
+      "image_url": "6004344-1.png",
+      "rating": 5,
+      "ibu": 20,
+      "beer_style": "XPA"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 67.99,
+        "units": 16,
+        "unit_price": 4.25,
+        "cost_per_standard": 3.04,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 19
+      },
+      "pack": {
+        "total_price": 21.99,
+        "units": 4,
+        "unit_price": 5.5,
+        "cost_per_standard": 3.93,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 15
+      },
+      "single": {
+        "total_price": 6.49,
+        "units": 1,
+        "unit_price": 6.49,
+        "cost_per_standard": 4.64,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 12
+      }
+    }
+  },
+  {
+    "stockcode": "916901",
+    "properties": {
+      "name": "Oettinger Pils Cans 500mLx6",
+      "name_clean": "Oettinger Pils Cans 500mLx6",
+      "brand": "Oettinger",
+      "size_ml": 500,
+      "size_clean": 500,
+      "percentage_raw": 4.7,
+      "standard_drinks_raw": 1.85,
+      "standard_drinks_clean": 1.85,
+      "vessel": "can",
+      "image_url": "916901-1.png",
+      "rating": 4.4,
+      "ibu": 26,
+      "beer_style": "Pilsner"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 67.99,
+        "units": 24,
+        "unit_price": 2.83,
+        "cost_per_standard": 1.53,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 39
+      },
+      "case_special": {
+        "total_price": 65,
+        "units": 24,
+        "unit_price": 2.71,
+        "cost_per_standard": 1.46,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 40
+      },
+      "pack": {
+        "total_price": 28.49,
+        "units": 6,
+        "unit_price": 4.75,
+        "cost_per_standard": 2.57,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 23
+      },
+      "single": {
+        "total_price": 5.99,
+        "units": 1,
+        "unit_price": 5.99,
+        "cost_per_standard": 3.24,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 18
+      }
+    }
+  },
+  {
     "stockcode": "6043777",
     "properties": {
       "name": "2 Sherpas Everest Pale Ale Can 6x355mL",
@@ -8603,6 +8455,50 @@
         "cost_per_standard": 2.12,
         "alcohol_tax_cost": 0.56,
         "alcohol_tax_percent": 26
+      }
+    }
+  },
+  {
+    "stockcode": "205776",
+    "properties": {
+      "name": "Kirin Ichiban Bottle 330mL",
+      "name_clean": "Kirin Ichiban",
+      "brand": "Kirin",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 5,
+      "standard_drinks_raw": 1.3,
+      "standard_drinks_clean": 1.3,
+      "vessel": "bottle",
+      "image_url": "205776-1.png",
+      "rating": 4,
+      "ibu": 18,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 55.95,
+        "units": 24,
+        "unit_price": 2.33,
+        "cost_per_standard": 1.79,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 34
+      },
+      "pack": {
+        "total_price": 22.49,
+        "units": 6,
+        "unit_price": 3.75,
+        "cost_per_standard": 2.88,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 21
+      },
+      "single": {
+        "total_price": 4.49,
+        "units": 1,
+        "unit_price": 4.49,
+        "cost_per_standard": 3.45,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 17
       }
     }
   },
@@ -8755,50 +8651,6 @@
     }
   },
   {
-    "stockcode": "456509",
-    "properties": {
-      "name": "YOUNG HENRYS Newtowner Australian Pale Ale Bottle 330mL",
-      "name_clean": "Young Henrys Newtowner Ple Ale",
-      "brand": "Young Henrys",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.8,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "bottle",
-      "image_url": "456509-1.png",
-      "rating": 4.2,
-      "ibu": 35,
-      "beer_style": "Pale Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 68.99,
-        "units": 24,
-        "unit_price": 2.87,
-        "cost_per_standard": 2.39,
-        "alcohol_tax_cost": 0.62,
-        "alcohol_tax_percent": 26
-      },
-      "pack": {
-        "total_price": 24.99,
-        "units": 6,
-        "unit_price": 4.17,
-        "cost_per_standard": 3.48,
-        "alcohol_tax_cost": 0.62,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 5.59,
-        "units": 1,
-        "unit_price": 5.59,
-        "cost_per_standard": 4.66,
-        "alcohol_tax_cost": 0.62,
-        "alcohol_tax_percent": 13
-      }
-    }
-  },
-  {
     "stockcode": "204819",
     "properties": {
       "name": "Pirate Life Brewing California Pale Ale 355mL Cans",
@@ -8847,6 +8699,50 @@
         "cost_per_standard": 3.43,
         "alcohol_tax_cost": 0.63,
         "alcohol_tax_percent": 18
+      }
+    }
+  },
+  {
+    "stockcode": "456509",
+    "properties": {
+      "name": "YOUNG HENRYS Newtowner Australian Pale Ale Bottle 330mL",
+      "name_clean": "Young Henrys Newtowner Ple Ale",
+      "brand": "Young Henrys",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.8,
+      "standard_drinks_raw": 1.2,
+      "standard_drinks_clean": 1.2,
+      "vessel": "bottle",
+      "image_url": "456509-1.png",
+      "rating": 4.2,
+      "ibu": 35,
+      "beer_style": "Pale Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 68.99,
+        "units": 24,
+        "unit_price": 2.87,
+        "cost_per_standard": 2.39,
+        "alcohol_tax_cost": 0.62,
+        "alcohol_tax_percent": 26
+      },
+      "pack": {
+        "total_price": 24.99,
+        "units": 6,
+        "unit_price": 4.17,
+        "cost_per_standard": 3.48,
+        "alcohol_tax_cost": 0.62,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 5.59,
+        "units": 1,
+        "unit_price": 5.59,
+        "cost_per_standard": 4.66,
+        "alcohol_tax_cost": 0.62,
+        "alcohol_tax_percent": 13
       }
     }
   },
@@ -9071,6 +8967,102 @@
     }
   },
   {
+    "stockcode": "6056279",
+    "properties": {
+      "name": "Victoria Bitter Mid 3.5 Cans 375mL",
+      "name_clean": "Victoria Bitter Mid 3.5",
+      "brand": "Victoria Bitter",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 3.5,
+      "standard_drinks_raw": 1,
+      "standard_drinks_clean": 1,
+      "vessel": "can",
+      "image_url": "6056279-1.png",
+      "rating": 4.4,
+      "ibu": 15,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 57.95,
+        "units": 30,
+        "unit_price": 1.93,
+        "cost_per_standard": 1.93,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 28
+      },
+      "case_special": {
+        "total_price": 57,
+        "units": 30,
+        "unit_price": 1.9,
+        "cost_per_standard": 1.9,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 28
+      },
+      "single": {
+        "total_price": 4.99,
+        "units": 1,
+        "unit_price": 4.99,
+        "cost_per_standard": 4.99,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 11
+      }
+    }
+  },
+  {
+    "stockcode": "309539",
+    "properties": {
+      "name": "Balter Cerveza Cans 6x375mL",
+      "name_clean": "Balter Cerveza",
+      "brand": "Balter",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4,
+      "standard_drinks_raw": 1.2,
+      "standard_drinks_clean": 1.2,
+      "vessel": "can",
+      "image_url": "309539-1.png",
+      "rating": 4.3,
+      "ibu": 15,
+      "beer_style": null
+    },
+    "pricing": {
+      "case": {
+        "total_price": 68.99,
+        "units": 24,
+        "unit_price": 2.87,
+        "cost_per_standard": 2.39,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 23
+      },
+      "case_special": {
+        "total_price": 60,
+        "units": 24,
+        "unit_price": 2.5,
+        "cost_per_standard": 2.08,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 26
+      },
+      "pack": {
+        "total_price": 21.99,
+        "units": 6,
+        "unit_price": 3.66,
+        "cost_per_standard": 3.05,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 18
+      },
+      "single": {
+        "total_price": 4.99,
+        "units": 1,
+        "unit_price": 4.99,
+        "cost_per_standard": 4.16,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 13
+      }
+    }
+  },
+  {
     "stockcode": "411193",
     "properties": {
       "name": "Monsuta Okinawa Dark Cans 6x350mL",
@@ -9119,50 +9111,6 @@
         "cost_per_standard": 4.99,
         "alcohol_tax_cost": 0.59,
         "alcohol_tax_percent": 12
-      }
-    }
-  },
-  {
-    "stockcode": "309539",
-    "properties": {
-      "name": "Balter Cerveza Cans 6x375mL",
-      "name_clean": "Balter Cerveza",
-      "brand": "Balter",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "can",
-      "image_url": "309539-1.png",
-      "rating": 4.3,
-      "ibu": 15,
-      "beer_style": null
-    },
-    "pricing": {
-      "case": {
-        "total_price": 68.99,
-        "units": 24,
-        "unit_price": 2.87,
-        "cost_per_standard": 2.39,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 23
-      },
-      "pack": {
-        "total_price": 21.99,
-        "units": 6,
-        "unit_price": 3.66,
-        "cost_per_standard": 3.05,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 18
-      },
-      "single": {
-        "total_price": 4.99,
-        "units": 1,
-        "unit_price": 4.99,
-        "cost_per_standard": 4.16,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 13
       }
     }
   },
@@ -9391,6 +9339,50 @@
         "cost_per_standard": 2,
         "alcohol_tax_cost": 0.66,
         "alcohol_tax_percent": 33
+      }
+    }
+  },
+  {
+    "stockcode": "357480",
+    "properties": {
+      "name": "Corona Extra Beer Bottles 355mLx6",
+      "name_clean": "Corona Extra Beer Bottles 355mLx6",
+      "brand": "Corona",
+      "size_ml": 355,
+      "size_clean": 355,
+      "percentage_raw": 4.5,
+      "standard_drinks_raw": 1.3,
+      "standard_drinks_clean": 1.3,
+      "vessel": "bottle",
+      "image_url": "357480-1.png",
+      "rating": 3,
+      "ibu": 18,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 64.99,
+        "units": 24,
+        "unit_price": 2.71,
+        "cost_per_standard": 2.08,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 27
+      },
+      "pack": {
+        "total_price": 21.95,
+        "units": 6,
+        "unit_price": 3.66,
+        "cost_per_standard": 2.82,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 20
+      },
+      "single": {
+        "total_price": 5.49,
+        "units": 1,
+        "unit_price": 5.49,
+        "cost_per_standard": 4.22,
+        "alcohol_tax_cost": 0.56,
+        "alcohol_tax_percent": 13
       }
     }
   },
@@ -9703,42 +9695,6 @@
     }
   },
   {
-    "stockcode": "6056279",
-    "properties": {
-      "name": "Victoria Bitter Mid 3.5 Cans 375mL",
-      "name_clean": "Victoria Bitter Mid 3.5",
-      "brand": "Victoria Bitter",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 3.5,
-      "standard_drinks_raw": 1,
-      "standard_drinks_clean": 1,
-      "vessel": "can",
-      "image_url": "6056279-1.png",
-      "rating": 4.4,
-      "ibu": 15,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 57.95,
-        "units": 30,
-        "unit_price": 1.93,
-        "cost_per_standard": 1.93,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 28
-      },
-      "single": {
-        "total_price": 4.99,
-        "units": 1,
-        "unit_price": 4.99,
-        "cost_per_standard": 4.99,
-        "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 11
-      }
-    }
-  },
-  {
     "stockcode": "717137",
     "properties": {
       "name": "Hollandia Beer Cans 500mLx4",
@@ -9861,12 +9817,12 @@
     },
     "pricing": {
       "case": {
-        "total_price": 68.95,
+        "total_price": 71.99,
         "units": 24,
-        "unit_price": 2.87,
-        "cost_per_standard": 2.21,
+        "unit_price": 3,
+        "cost_per_standard": 2.31,
         "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 26
+        "alcohol_tax_percent": 25
       },
       "pack": {
         "total_price": 23.99,
@@ -10303,7 +10259,7 @@
       "standard_drinks_clean": 1.6,
       "vessel": "can",
       "image_url": "6054977-1.png",
-      "rating": 5,
+      "rating": 4.2,
       "ibu": null,
       "beer_style": null
     },
@@ -12077,12 +12033,12 @@
         "alcohol_tax_percent": 19
       },
       "pack": {
-        "total_price": 22.99,
+        "total_price": 24.49,
         "units": 6,
-        "unit_price": 3.83,
-        "cost_per_standard": 3.48,
+        "unit_price": 4.08,
+        "cost_per_standard": 3.71,
         "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 16
+        "alcohol_tax_percent": 15
       },
       "single": {
         "total_price": 5.99,
@@ -12271,6 +12227,50 @@
     }
   },
   {
+    "stockcode": "64871",
+    "properties": {
+      "name": "Tooheys Old Dark Ale Bottles 375mL",
+      "name_clean": "Tooheys Old Dark Ale",
+      "brand": "Tooheys",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.4,
+      "standard_drinks_raw": 1.3,
+      "standard_drinks_clean": 1.3,
+      "vessel": "bottle",
+      "image_url": "64871-1.png",
+      "rating": 4.7,
+      "ibu": 13,
+      "beer_style": "Dark Beer"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 67.95,
+        "units": 24,
+        "unit_price": 2.83,
+        "cost_per_standard": 2.18,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 26
+      },
+      "pack": {
+        "total_price": 21.95,
+        "units": 6,
+        "unit_price": 3.66,
+        "cost_per_standard": 2.82,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 20
+      },
+      "single": {
+        "total_price": 5.49,
+        "units": 1,
+        "unit_price": 5.49,
+        "cost_per_standard": 4.22,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 14
+      }
+    }
+  },
+  {
     "stockcode": "717160",
     "properties": {
       "name": "Pabst Blue Ribbon Premium Lager Cans 473mLx6",
@@ -12319,50 +12319,6 @@
         "cost_per_standard": 3.33,
         "alcohol_tax_cost": 0.57,
         "alcohol_tax_percent": 17
-      }
-    }
-  },
-  {
-    "stockcode": "64871",
-    "properties": {
-      "name": "Tooheys Old Dark Ale Bottles 375mL",
-      "name_clean": "Tooheys Old Dark Ale",
-      "brand": "Tooheys",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.4,
-      "standard_drinks_raw": 1.3,
-      "standard_drinks_clean": 1.3,
-      "vessel": "bottle",
-      "image_url": "64871-1.png",
-      "rating": 4.7,
-      "ibu": 13,
-      "beer_style": "Dark Beer"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 67.95,
-        "units": 24,
-        "unit_price": 2.83,
-        "cost_per_standard": 2.18,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 26
-      },
-      "pack": {
-        "total_price": 21.95,
-        "units": 6,
-        "unit_price": 3.66,
-        "cost_per_standard": 2.82,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 20
-      },
-      "single": {
-        "total_price": 5.49,
-        "units": 1,
-        "unit_price": 5.49,
-        "cost_per_standard": 4.22,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 14
       }
     }
   },
@@ -12975,58 +12931,6 @@
     }
   },
   {
-    "stockcode": "363586",
-    "properties": {
-      "name": "Stone & Wood Pacific Ale Bottles 330mLx6",
-      "name_clean": "Stone & Wood Pacific Ale Bottles 330mLx6",
-      "brand": "Stone & Wood",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4.4,
-      "standard_drinks_raw": 1.1,
-      "standard_drinks_clean": 1.1,
-      "vessel": "bottle",
-      "image_url": "363586-1.png",
-      "rating": 4.2,
-      "ibu": 30,
-      "beer_style": "Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 81.95,
-        "units": 24,
-        "unit_price": 3.41,
-        "cost_per_standard": 3.1,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 19
-      },
-      "case_special": {
-        "total_price": 80,
-        "units": 24,
-        "unit_price": 3.33,
-        "cost_per_standard": 3.03,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 20
-      },
-      "pack": {
-        "total_price": 24.95,
-        "units": 6,
-        "unit_price": 4.16,
-        "cost_per_standard": 3.78,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 16
-      },
-      "single": {
-        "total_price": 5.49,
-        "units": 1,
-        "unit_price": 5.49,
-        "cost_per_standard": 4.99,
-        "alcohol_tax_cost": 0.6,
-        "alcohol_tax_percent": 12
-      }
-    }
-  },
-  {
     "stockcode": "137935",
     "properties": {
       "name": "Zytho Brewing Velvet Luxe Stout Cans 375mLx4",
@@ -13527,6 +13431,58 @@
     }
   },
   {
+    "stockcode": "363586",
+    "properties": {
+      "name": "Stone & Wood Pacific Ale Bottles 330mLx6",
+      "name_clean": "Stone & Wood Pacific Ale Bottles 330mLx6",
+      "brand": "Stone & Wood",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4.4,
+      "standard_drinks_raw": 1.1,
+      "standard_drinks_clean": 1.1,
+      "vessel": "bottle",
+      "image_url": "363586-1.png",
+      "rating": 4.2,
+      "ibu": 30,
+      "beer_style": "Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 81.99,
+        "units": 24,
+        "unit_price": 3.42,
+        "cost_per_standard": 3.11,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 19
+      },
+      "case_special": {
+        "total_price": 80,
+        "units": 24,
+        "unit_price": 3.33,
+        "cost_per_standard": 3.03,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 20
+      },
+      "pack": {
+        "total_price": 24.95,
+        "units": 6,
+        "unit_price": 4.16,
+        "cost_per_standard": 3.78,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 16
+      },
+      "single": {
+        "total_price": 5.49,
+        "units": 1,
+        "unit_price": 5.49,
+        "cost_per_standard": 4.99,
+        "alcohol_tax_cost": 0.6,
+        "alcohol_tax_percent": 12
+      }
+    }
+  },
+  {
     "stockcode": "94478",
     "properties": {
       "name": "Balter Hazy IPA Cans 4x4x375mL",
@@ -13647,42 +13603,6 @@
         "cost_per_standard": 5.71,
         "alcohol_tax_cost": 0.61,
         "alcohol_tax_percent": 11
-      }
-    }
-  },
-  {
-    "stockcode": "6076497",
-    "properties": {
-      "name": "Magners Original Irish Cider Can 3x10x330mL",
-      "name_clean": "Magners Original Irish Cider",
-      "brand": "Magners",
-      "size_ml": 3300,
-      "size_clean": 330,
-      "percentage_raw": 4.5,
-      "standard_drinks_raw": 1.2,
-      "standard_drinks_clean": 1.2,
-      "vessel": "can",
-      "image_url": "6076497-1.png",
-      "rating": null,
-      "ibu": null,
-      "beer_style": "Other"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 84.99,
-        "units": 3,
-        "unit_price": 28.33,
-        "cost_per_standard": 23.61,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 2
-      },
-      "single": {
-        "total_price": 34.99,
-        "units": 1,
-        "unit_price": 34.99,
-        "cost_per_standard": 29.16,
-        "alcohol_tax_cost": 0.56,
-        "alcohol_tax_percent": 2
       }
     }
   },
@@ -13835,42 +13755,6 @@
     }
   },
   {
-    "stockcode": "25500",
-    "properties": {
-      "name": "Coopers Best Extra Stout Longneck 750mL",
-      "name_clean": "Coopers Best Extra Stout",
-      "brand": "Coopers",
-      "size_ml": 750,
-      "size_clean": 750,
-      "percentage_raw": 6.3,
-      "standard_drinks_raw": 3.7,
-      "standard_drinks_clean": 3.7,
-      "vessel": "longneck",
-      "image_url": "25500-1.png",
-      "rating": 4.9,
-      "ibu": 40,
-      "beer_style": "Stout"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 83.99,
-        "units": 12,
-        "unit_price": 7,
-        "cost_per_standard": 1.89,
-        "alcohol_tax_cost": 0.64,
-        "alcohol_tax_percent": 34
-      },
-      "single": {
-        "total_price": 9.49,
-        "units": 1,
-        "unit_price": 9.49,
-        "cost_per_standard": 2.56,
-        "alcohol_tax_cost": 0.64,
-        "alcohol_tax_percent": 25
-      }
-    }
-  },
-  {
     "stockcode": "880430",
     "properties": {
       "name": "Feral Brewing Co. Biggie Juice East Coast IPA 4x375mL",
@@ -13911,6 +13795,42 @@
         "cost_per_standard": 4.44,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 14
+      }
+    }
+  },
+  {
+    "stockcode": "25500",
+    "properties": {
+      "name": "Coopers Best Extra Stout Longneck 750mL",
+      "name_clean": "Coopers Best Extra Stout",
+      "brand": "Coopers",
+      "size_ml": 750,
+      "size_clean": 750,
+      "percentage_raw": 6.3,
+      "standard_drinks_raw": 3.7,
+      "standard_drinks_clean": 3.7,
+      "vessel": "longneck",
+      "image_url": "25500-1.png",
+      "rating": 4.9,
+      "ibu": 40,
+      "beer_style": "Stout"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 83.99,
+        "units": 12,
+        "unit_price": 7,
+        "cost_per_standard": 1.89,
+        "alcohol_tax_cost": 0.64,
+        "alcohol_tax_percent": 34
+      },
+      "single": {
+        "total_price": 9.49,
+        "units": 1,
+        "unit_price": 9.49,
+        "cost_per_standard": 2.56,
+        "alcohol_tax_cost": 0.64,
+        "alcohol_tax_percent": 25
       }
     }
   },
@@ -14187,6 +14107,50 @@
     }
   },
   {
+    "stockcode": "18495",
+    "properties": {
+      "name": "Two Bays Brewing Co. Gluten Free Pale Ale Cans 4x4x375mL",
+      "name_clean": "Two Bays Brewing Co. Gluten Free Pale Ale",
+      "brand": "Two Bays Brewing Co.",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.5,
+      "standard_drinks_raw": 1.3,
+      "standard_drinks_clean": 1.3,
+      "vessel": "can",
+      "image_url": "18495-1.png",
+      "rating": 3.9,
+      "ibu": 28,
+      "beer_style": "Pale Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 86.99,
+        "units": 16,
+        "unit_price": 5.44,
+        "cost_per_standard": 4.18,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 14
+      },
+      "pack": {
+        "total_price": 29.99,
+        "units": 4,
+        "unit_price": 7.5,
+        "cost_per_standard": 5.77,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 10
+      },
+      "single": {
+        "total_price": 7.99,
+        "units": 1,
+        "unit_price": 7.99,
+        "cost_per_standard": 6.15,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 10
+      }
+    }
+  },
+  {
     "stockcode": "6088324",
     "properties": {
       "name": "The Summer Selection 8 Pack Gift Packaging",
@@ -14204,6 +14168,58 @@
       "beer_style": null
     },
     "pricing": {}
+  },
+  {
+    "stockcode": "317781",
+    "properties": {
+      "name": "4 Pines Dark Lager Can 6x4x375mL",
+      "name_clean": "4 Pines Dark Lager",
+      "brand": "4 Pines",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 4.5,
+      "standard_drinks_raw": 1.3,
+      "standard_drinks_clean": 1.3,
+      "vessel": "can",
+      "image_url": "317781-1.png",
+      "rating": 4.3,
+      "ibu": null,
+      "beer_style": "Lager"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 89.99,
+        "units": 24,
+        "unit_price": 3.75,
+        "cost_per_standard": 2.88,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 20
+      },
+      "case_special": {
+        "total_price": 69,
+        "units": 24,
+        "unit_price": 2.88,
+        "cost_per_standard": 2.22,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 27
+      },
+      "pack": {
+        "total_price": 17.99,
+        "units": 4,
+        "unit_price": 4.5,
+        "cost_per_standard": 3.46,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 17
+      },
+      "single": {
+        "total_price": 5.99,
+        "units": 1,
+        "unit_price": 5.99,
+        "cost_per_standard": 4.61,
+        "alcohol_tax_cost": 0.59,
+        "alcohol_tax_percent": 13
+      }
+    }
   },
   {
     "stockcode": "661660",
@@ -14290,58 +14306,6 @@
         "cost_per_standard": 4.99,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 12
-      }
-    }
-  },
-  {
-    "stockcode": "317781",
-    "properties": {
-      "name": "4 Pines Dark Lager Can 6x4x375mL",
-      "name_clean": "4 Pines Dark Lager",
-      "brand": "4 Pines",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.5,
-      "standard_drinks_raw": 1.3,
-      "standard_drinks_clean": 1.3,
-      "vessel": "can",
-      "image_url": "317781-1.png",
-      "rating": 4.3,
-      "ibu": null,
-      "beer_style": "Lager"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 89.99,
-        "units": 24,
-        "unit_price": 3.75,
-        "cost_per_standard": 2.88,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 20
-      },
-      "case_special": {
-        "total_price": 69,
-        "units": 24,
-        "unit_price": 2.88,
-        "cost_per_standard": 2.22,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 27
-      },
-      "pack": {
-        "total_price": 17.99,
-        "units": 4,
-        "unit_price": 4.5,
-        "cost_per_standard": 3.46,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 17
-      },
-      "single": {
-        "total_price": 5.99,
-        "units": 1,
-        "unit_price": 5.99,
-        "cost_per_standard": 4.61,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 13
       }
     }
   },
@@ -14618,58 +14582,6 @@
     }
   },
   {
-    "stockcode": "97273",
-    "properties": {
-      "name": "James Squire Ginger Beer Cans 330mLx6",
-      "name_clean": "James Squire Ginger Beer Cans 330mLx6",
-      "brand": "James Squire",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4,
-      "standard_drinks_raw": 1,
-      "standard_drinks_clean": 1,
-      "vessel": "can",
-      "image_url": "97273-1.png",
-      "rating": 4.4,
-      "ibu": 0,
-      "beer_style": "Ginger Beer"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 89.95,
-        "units": 24,
-        "unit_price": 3.75,
-        "cost_per_standard": 3.75,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 15
-      },
-      "pack": {
-        "total_price": 25.95,
-        "units": 6,
-        "unit_price": 4.33,
-        "cost_per_standard": 4.33,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 13
-      },
-      "pack_special": {
-        "total_price": 25,
-        "units": 6,
-        "unit_price": 4.17,
-        "cost_per_standard": 4.17,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 14
-      },
-      "single": {
-        "total_price": 6.49,
-        "units": 1,
-        "unit_price": 6.49,
-        "cost_per_standard": 6.49,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 9
-      }
-    }
-  },
-  {
     "stockcode": "83605",
     "properties": {
       "name": "Grifter Brewing Pale Ale Cans 6x4x375mL",
@@ -14802,6 +14714,58 @@
     }
   },
   {
+    "stockcode": "97273",
+    "properties": {
+      "name": "James Squire Ginger Beer Cans 330mLx6",
+      "name_clean": "James Squire Ginger Beer Cans 330mLx6",
+      "brand": "James Squire",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4,
+      "standard_drinks_raw": 1,
+      "standard_drinks_clean": 1,
+      "vessel": "can",
+      "image_url": "97273-1.png",
+      "rating": 4.4,
+      "ibu": 0,
+      "beer_style": "Ginger Beer"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 89.95,
+        "units": 24,
+        "unit_price": 3.75,
+        "cost_per_standard": 3.75,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 15
+      },
+      "pack": {
+        "total_price": 25.95,
+        "units": 6,
+        "unit_price": 4.33,
+        "cost_per_standard": 4.33,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 13
+      },
+      "pack_special": {
+        "total_price": 25,
+        "units": 6,
+        "unit_price": 4.17,
+        "cost_per_standard": 4.17,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 14
+      },
+      "single": {
+        "total_price": 6.49,
+        "units": 1,
+        "unit_price": 6.49,
+        "cost_per_standard": 6.49,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 9
+      }
+    }
+  },
+  {
     "stockcode": "6027242",
     "properties": {
       "name": "Great Northern GingerBeer 3.5P Can 330mL",
@@ -14856,18 +14820,18 @@
   {
     "stockcode": "6069376",
     "properties": {
-      "name": "DEL Green BeaconAllpress Hcomb MchaStout 375",
-      "name_clean": "DEL Green BeaconAllpress Hcomb MchaStout 375",
+      "name": "Green Beacon Allpress Honeycomb Mocha Flavoured Stout Cans 375mLx4",
+      "name_clean": "Green Beacon Allpress Honeycomb Mocha Flavoured Stout Cans 375mLx4",
       "brand": "Green Beacon",
       "size_ml": 375,
       "size_clean": 375,
       "percentage_raw": 5.5,
       "standard_drinks_raw": 1.6,
       "standard_drinks_clean": 1.6,
-      "vessel": null,
+      "vessel": "can",
       "image_url": "6069376-1.png",
       "rating": 4,
-      "ibu": 35,
+      "ibu": null,
       "beer_style": "Flavoured Beer"
     },
     "pricing": {
@@ -14878,6 +14842,14 @@
         "cost_per_standard": 2.47,
         "alcohol_tax_cost": 0.63,
         "alcohol_tax_percent": 26
+      },
+      "pack": {
+        "total_price": 22.99,
+        "units": 4,
+        "unit_price": 5.75,
+        "cost_per_standard": 3.59,
+        "alcohol_tax_cost": 0.63,
+        "alcohol_tax_percent": 18
       },
       "single": {
         "total_price": 6.49,
@@ -14974,50 +14946,6 @@
         "cost_per_standard": 4.99,
         "alcohol_tax_cost": 0.55,
         "alcohol_tax_percent": 11
-      }
-    }
-  },
-  {
-    "stockcode": "910514",
-    "properties": {
-      "name": "Guinness Draught Stout Cans 6X470mL",
-      "name_clean": "Guinness Draught Stout",
-      "brand": "Guinness",
-      "size_ml": 470,
-      "size_clean": 470,
-      "percentage_raw": 4.2,
-      "standard_drinks_raw": 1.6,
-      "standard_drinks_clean": 1.6,
-      "vessel": "can",
-      "image_url": "910514-1.png",
-      "rating": 2.2,
-      "ibu": 35,
-      "beer_style": "Stout"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 94.95,
-        "units": 24,
-        "unit_price": 3.96,
-        "cost_per_standard": 2.47,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 22
-      },
-      "pack": {
-        "total_price": 24.95,
-        "units": 6,
-        "unit_price": 4.16,
-        "cost_per_standard": 2.6,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 21
-      },
-      "single": {
-        "total_price": 7.49,
-        "units": 1,
-        "unit_price": 7.49,
-        "cost_per_standard": 4.68,
-        "alcohol_tax_cost": 0.55,
-        "alcohol_tax_percent": 12
       }
     }
   },
@@ -15362,50 +15290,6 @@
     }
   },
   {
-    "stockcode": "18495",
-    "properties": {
-      "name": "Two Bays Brewing Co. Gluten Free Pale Ale Cans 4x4x375mL",
-      "name_clean": "Two Bays Brewing Co. Gluten Free Pale Ale",
-      "brand": "Two Bays Brewing Co.",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 4.5,
-      "standard_drinks_raw": 1.3,
-      "standard_drinks_clean": 1.3,
-      "vessel": "can",
-      "image_url": "18495-1.png",
-      "rating": 3.9,
-      "ibu": 28,
-      "beer_style": "Pale Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 98.99,
-        "units": 16,
-        "unit_price": 6.19,
-        "cost_per_standard": 4.76,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 12
-      },
-      "pack": {
-        "total_price": 29.99,
-        "units": 4,
-        "unit_price": 7.5,
-        "cost_per_standard": 5.77,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 10
-      },
-      "single": {
-        "total_price": 7.99,
-        "units": 1,
-        "unit_price": 7.99,
-        "cost_per_standard": 6.15,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 10
-      }
-    }
-  },
-  {
     "stockcode": "49340",
     "properties": {
       "name": "Guinness Extra Stout 750mL",
@@ -15438,50 +15322,6 @@
         "cost_per_standard": 2.64,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 23
-      }
-    }
-  },
-  {
-    "stockcode": "19559",
-    "properties": {
-      "name": "Guinness Extra Stout Bottles 6x375mL",
-      "name_clean": "Guinness Extra Stout",
-      "brand": "Guinness",
-      "size_ml": 375,
-      "size_clean": 375,
-      "percentage_raw": 6,
-      "standard_drinks_raw": 1.8,
-      "standard_drinks_clean": 1.8,
-      "vessel": "bottle",
-      "image_url": "19559-1.png",
-      "rating": 3.8,
-      "ibu": 47,
-      "beer_style": "Stout"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 88.49,
-        "units": 24,
-        "unit_price": 3.69,
-        "cost_per_standard": 2.05,
-        "alcohol_tax_cost": 0.62,
-        "alcohol_tax_percent": 30
-      },
-      "pack": {
-        "total_price": 26.99,
-        "units": 6,
-        "unit_price": 4.5,
-        "cost_per_standard": 2.5,
-        "alcohol_tax_cost": 0.62,
-        "alcohol_tax_percent": 25
-      },
-      "single": {
-        "total_price": 5.99,
-        "units": 1,
-        "unit_price": 5.99,
-        "cost_per_standard": 3.33,
-        "alcohol_tax_cost": 0.62,
-        "alcohol_tax_percent": 19
       }
     }
   },
@@ -15526,6 +15366,50 @@
         "cost_per_standard": 5.26,
         "alcohol_tax_cost": 0.61,
         "alcohol_tax_percent": 12
+      }
+    }
+  },
+  {
+    "stockcode": "19559",
+    "properties": {
+      "name": "Guinness Extra Stout Bottles 6x375mL",
+      "name_clean": "Guinness Extra Stout",
+      "brand": "Guinness",
+      "size_ml": 375,
+      "size_clean": 375,
+      "percentage_raw": 6,
+      "standard_drinks_raw": 1.8,
+      "standard_drinks_clean": 1.8,
+      "vessel": "bottle",
+      "image_url": "19559-1.png",
+      "rating": 3.8,
+      "ibu": 47,
+      "beer_style": "Stout"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 88.49,
+        "units": 24,
+        "unit_price": 3.69,
+        "cost_per_standard": 2.05,
+        "alcohol_tax_cost": 0.62,
+        "alcohol_tax_percent": 30
+      },
+      "pack": {
+        "total_price": 26.99,
+        "units": 6,
+        "unit_price": 4.5,
+        "cost_per_standard": 2.5,
+        "alcohol_tax_cost": 0.62,
+        "alcohol_tax_percent": 25
+      },
+      "single": {
+        "total_price": 5.99,
+        "units": 1,
+        "unit_price": 5.99,
+        "cost_per_standard": 3.33,
+        "alcohol_tax_cost": 0.62,
+        "alcohol_tax_percent": 19
       }
     }
   },
@@ -15750,6 +15634,94 @@
     }
   },
   {
+    "stockcode": "910514",
+    "properties": {
+      "name": "Guinness Draught Stout Cans 6X470mL",
+      "name_clean": "Guinness Draught Stout",
+      "brand": "Guinness",
+      "size_ml": 470,
+      "size_clean": 470,
+      "percentage_raw": 4.2,
+      "standard_drinks_raw": 1.6,
+      "standard_drinks_clean": 1.6,
+      "vessel": "can",
+      "image_url": "910514-1.png",
+      "rating": 2.2,
+      "ibu": 35,
+      "beer_style": "Stout"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 94.95,
+        "units": 24,
+        "unit_price": 3.96,
+        "cost_per_standard": 2.47,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 22
+      },
+      "pack": {
+        "total_price": 24.95,
+        "units": 6,
+        "unit_price": 4.16,
+        "cost_per_standard": 2.6,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 21
+      },
+      "single": {
+        "total_price": 7.49,
+        "units": 1,
+        "unit_price": 7.49,
+        "cost_per_standard": 4.68,
+        "alcohol_tax_cost": 0.55,
+        "alcohol_tax_percent": 12
+      }
+    }
+  },
+  {
+    "stockcode": "910438",
+    "properties": {
+      "name": "Kilkenny Draught Irish Ale Cans 6X470M",
+      "name_clean": "Kilkenny Draught Irish Ale",
+      "brand": "Kilkenny",
+      "size_ml": 470,
+      "size_clean": 470,
+      "percentage_raw": 4.3,
+      "standard_drinks_raw": 1.59,
+      "standard_drinks_clean": 1.59,
+      "vessel": "can",
+      "image_url": "910438-1.png",
+      "rating": 2.5,
+      "ibu": 10,
+      "beer_style": "Amber & Red Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 98.99,
+        "units": 24,
+        "unit_price": 4.12,
+        "cost_per_standard": 2.59,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 22
+      },
+      "pack": {
+        "total_price": 32.49,
+        "units": 6,
+        "unit_price": 5.42,
+        "cost_per_standard": 3.41,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 17
+      },
+      "single": {
+        "total_price": 7.99,
+        "units": 1,
+        "unit_price": 7.99,
+        "cost_per_standard": 5.03,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 11
+      }
+    }
+  },
+  {
     "stockcode": "277770",
     "properties": {
       "name": "4 Pines Hazy Pale Ale Cans 375mL",
@@ -15798,50 +15770,6 @@
         "cost_per_standard": 4.72,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 13
-      }
-    }
-  },
-  {
-    "stockcode": "910438",
-    "properties": {
-      "name": "Kilkenny Draught Irish Ale Cans 6X470M",
-      "name_clean": "Kilkenny Draught Irish Ale",
-      "brand": "Kilkenny",
-      "size_ml": 470,
-      "size_clean": 470,
-      "percentage_raw": 4.3,
-      "standard_drinks_raw": 1.59,
-      "standard_drinks_clean": 1.59,
-      "vessel": "can",
-      "image_url": "910438-1.png",
-      "rating": 2.5,
-      "ibu": 10,
-      "beer_style": "Amber & Red Ale"
-    },
-    "pricing": {
-      "case": {
-        "total_price": 98.99,
-        "units": 24,
-        "unit_price": 4.12,
-        "cost_per_standard": 2.59,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 22
-      },
-      "pack": {
-        "total_price": 32.49,
-        "units": 6,
-        "unit_price": 5.42,
-        "cost_per_standard": 3.41,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 17
-      },
-      "single": {
-        "total_price": 7.99,
-        "units": 1,
-        "unit_price": 7.99,
-        "cost_per_standard": 5.03,
-        "alcohol_tax_cost": 0.57,
-        "alcohol_tax_percent": 11
       }
     }
   },
@@ -15970,6 +15898,58 @@
     }
   },
   {
+    "stockcode": "6087518",
+    "properties": {
+      "name": "Brookvale Union Mao Paple Gnr Beer 330mL",
+      "name_clean": "Brookvale Union Mao Paple Gnr Beer",
+      "brand": "Brookvale Union",
+      "size_ml": 330,
+      "size_clean": 330,
+      "percentage_raw": 4,
+      "standard_drinks_raw": 1,
+      "standard_drinks_clean": 1,
+      "vessel": null,
+      "image_url": "6087518-1.png",
+      "rating": 5,
+      "ibu": null,
+      "beer_style": null
+    },
+    "pricing": {
+      "case": {
+        "total_price": 100.99,
+        "units": 24,
+        "unit_price": 4.21,
+        "cost_per_standard": 4.21,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 14
+      },
+      "case_special": {
+        "total_price": 92,
+        "units": 24,
+        "unit_price": 3.83,
+        "cost_per_standard": 3.83,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 15
+      },
+      "pack": {
+        "total_price": 32.99,
+        "units": 6,
+        "unit_price": 5.5,
+        "cost_per_standard": 5.5,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 11
+      },
+      "single": {
+        "total_price": 6.99,
+        "units": 1,
+        "unit_price": 6.99,
+        "cost_per_standard": 6.99,
+        "alcohol_tax_cost": 0.58,
+        "alcohol_tax_percent": 8
+      }
+    }
+  },
+  {
     "stockcode": "6027307",
     "properties": {
       "name": "Tennent's Lager Can 6x4x500mL",
@@ -16010,50 +15990,6 @@
         "cost_per_standard": 3.25,
         "alcohol_tax_cost": 0.59,
         "alcohol_tax_percent": 18
-      }
-    }
-  },
-  {
-    "stockcode": "6087518",
-    "properties": {
-      "name": "Brookvale Union Mao Paple Gnr Beer 330mL",
-      "name_clean": "Brookvale Union Mao Paple Gnr Beer",
-      "brand": "Brookvale Union",
-      "size_ml": 330,
-      "size_clean": 330,
-      "percentage_raw": 4,
-      "standard_drinks_raw": 1,
-      "standard_drinks_clean": 1,
-      "vessel": null,
-      "image_url": "6087518-1.png",
-      "rating": 5,
-      "ibu": null,
-      "beer_style": null
-    },
-    "pricing": {
-      "case": {
-        "total_price": 100.99,
-        "units": 24,
-        "unit_price": 4.21,
-        "cost_per_standard": 4.21,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 14
-      },
-      "pack": {
-        "total_price": 32.99,
-        "units": 6,
-        "unit_price": 5.5,
-        "cost_per_standard": 5.5,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 11
-      },
-      "single": {
-        "total_price": 6.99,
-        "units": 1,
-        "unit_price": 6.99,
-        "cost_per_standard": 6.99,
-        "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 8
       }
     }
   },
@@ -16208,28 +16144,28 @@
     },
     "pricing": {
       "case": {
-        "total_price": 78.75,
+        "total_price": 104.99,
         "units": 24,
-        "unit_price": 3.28,
-        "cost_per_standard": 3.28,
+        "unit_price": 4.37,
+        "cost_per_standard": 4.37,
         "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 18
+        "alcohol_tax_percent": 13
       },
       "pack": {
-        "total_price": 21,
+        "total_price": 29.99,
         "units": 6,
-        "unit_price": 3.5,
-        "cost_per_standard": 3.5,
+        "unit_price": 5,
+        "cost_per_standard": 5,
         "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 17
+        "alcohol_tax_percent": 12
       },
       "single": {
-        "total_price": 3.2,
+        "total_price": 6.19,
         "units": 1,
-        "unit_price": 3.2,
-        "cost_per_standard": 3.2,
+        "unit_price": 6.19,
+        "cost_per_standard": 6.19,
         "alcohol_tax_cost": 0.58,
-        "alcohol_tax_percent": 18
+        "alcohol_tax_percent": 9
       }
     }
   },
