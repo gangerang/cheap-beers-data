@@ -1995,6 +1995,66 @@
     }
   },
   {
+    "stockcode": "6079177",
+    "properties": {
+      "name": "Bintang Radler Lemon Can 320mL",
+      "name_clean": "Bintang Radler Lemon",
+      "brand": "Bintang",
+      "size_ml": 320,
+      "size_clean": 320,
+      "percentage_raw": 2,
+      "standard_drinks_raw": 0.5,
+      "standard_drinks_clean": 0.5,
+      "vessel": "can",
+      "image_url": "6079177-1.png",
+      "rating": 4.6,
+      "ibu": null,
+      "beer_style": "Flavoured Beer"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 51.99,
+        "units": 24,
+        "unit_price": 2.17,
+        "cost_per_standard": 4.34,
+        "alcohol_tax_cost": 0.29,
+        "alcohol_tax_percent": 7
+      },
+      "case_special": {
+        "total_price": 45,
+        "units": 24,
+        "unit_price": 1.88,
+        "cost_per_standard": 3.76,
+        "alcohol_tax_cost": 0.29,
+        "alcohol_tax_percent": 8
+      },
+      "pack": {
+        "total_price": 17.49,
+        "units": 6,
+        "unit_price": 2.91,
+        "cost_per_standard": 5.82,
+        "alcohol_tax_cost": 0.29,
+        "alcohol_tax_percent": 5
+      },
+      "pack_special": {
+        "total_price": 15,
+        "units": 6,
+        "unit_price": 2.5,
+        "cost_per_standard": 5,
+        "alcohol_tax_cost": 0.29,
+        "alcohol_tax_percent": 6
+      },
+      "single": {
+        "total_price": 6.99,
+        "units": 1,
+        "unit_price": 6.99,
+        "cost_per_standard": 13.98,
+        "alcohol_tax_cost": 0.29,
+        "alcohol_tax_percent": 2
+      }
+    }
+  },
+  {
     "stockcode": "316833",
     "properties": {
       "name": "Hawke's Brewing Co. Half XPA Cans 375mLx6",
@@ -4509,12 +4569,12 @@
         "alcohol_tax_percent": 11
       },
       "pack_special": {
-        "total_price": 18,
+        "total_price": 16,
         "units": 4,
-        "unit_price": 4.5,
-        "cost_per_standard": 4.5,
+        "unit_price": 4,
+        "cost_per_standard": 4,
         "alcohol_tax_cost": 0.54,
-        "alcohol_tax_percent": 12
+        "alcohol_tax_percent": 14
       },
       "single": {
         "total_price": 5.99,
@@ -5055,6 +5115,14 @@
         "cost_per_standard": 3.5,
         "alcohol_tax_cost": 0.54,
         "alcohol_tax_percent": 15
+      },
+      "pack_special": {
+        "total_price": 17,
+        "units": 6,
+        "unit_price": 2.83,
+        "cost_per_standard": 2.83,
+        "alcohol_tax_cost": 0.54,
+        "alcohol_tax_percent": 19
       },
       "single": {
         "total_price": 5.49,
@@ -5731,6 +5799,14 @@
         "cost_per_standard": 2.18,
         "alcohol_tax_cost": 0.53,
         "alcohol_tax_percent": 24
+      },
+      "case_special": {
+        "total_price": 45,
+        "units": 24,
+        "unit_price": 1.88,
+        "cost_per_standard": 2.09,
+        "alcohol_tax_cost": 0.53,
+        "alcohol_tax_percent": 25
       },
       "pack": {
         "total_price": 19.49,
@@ -7087,7 +7163,7 @@
       "standard_drinks_clean": 1.2,
       "vessel": "can",
       "image_url": "911661-1.png",
-      "rating": 4.3,
+      "rating": 4.4,
       "ibu": 13,
       "beer_style": "Lager"
     },
@@ -8311,6 +8387,14 @@
         "cost_per_standard": 2.02,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 31
+      },
+      "case_special": {
+        "total_price": 58,
+        "units": 24,
+        "unit_price": 2.42,
+        "cost_per_standard": 1.73,
+        "alcohol_tax_cost": 0.62,
+        "alcohol_tax_percent": 36
       },
       "pack": {
         "total_price": 23.49,
@@ -12251,7 +12335,7 @@
       "standard_drinks_clean": 1.3,
       "vessel": "can",
       "image_url": "191777-1.png",
-      "rating": 3.7,
+      "rating": null,
       "ibu": 21,
       "beer_style": "Pale Ale"
     },
