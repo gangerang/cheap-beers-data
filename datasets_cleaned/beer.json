@@ -1031,7 +1031,7 @@
       "standard_drinks_clean": 1.1,
       "vessel": "can",
       "image_url": "6079728-1.png",
-      "rating": 4,
+      "rating": 3.5,
       "ibu": null,
       "beer_style": "Lager"
     },
@@ -5800,14 +5800,6 @@
         "alcohol_tax_cost": 0.53,
         "alcohol_tax_percent": 24
       },
-      "case_special": {
-        "total_price": 45,
-        "units": 24,
-        "unit_price": 1.88,
-        "cost_per_standard": 2.09,
-        "alcohol_tax_cost": 0.53,
-        "alcohol_tax_percent": 25
-      },
       "pack": {
         "total_price": 19.49,
         "units": 6,
@@ -6683,7 +6675,7 @@
       "standard_drinks_clean": 1.3,
       "vessel": "can",
       "image_url": "6074250-1.png",
-      "rating": 3.9,
+      "rating": 3.7,
       "ibu": null,
       "beer_style": "Stout"
     },
@@ -8387,14 +8379,6 @@
         "cost_per_standard": 2.02,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 31
-      },
-      "case_special": {
-        "total_price": 58,
-        "units": 24,
-        "unit_price": 2.42,
-        "cost_per_standard": 1.73,
-        "alcohol_tax_cost": 0.62,
-        "alcohol_tax_percent": 36
       },
       "pack": {
         "total_price": 23.49,
@@ -14391,25 +14375,6 @@
     }
   },
   {
-    "stockcode": "6088324",
-    "properties": {
-      "name": "The Summer Selection 8 Pack Gift Packaging",
-      "name_clean": "The Summer Selection 8 Pack Gift Packaging",
-      "brand": "The Summer",
-      "size_ml": 1000,
-      "size_clean": null,
-      "percentage_raw": null,
-      "standard_drinks_raw": null,
-      "standard_drinks_clean": null,
-      "vessel": null,
-      "image_url": "6088324-1.png",
-      "rating": null,
-      "ibu": null,
-      "beer_style": null
-    },
-    "pricing": {}
-  },
-  {
     "stockcode": "317781",
     "properties": {
       "name": "4 Pines Dark Lager Can 6x4x375mL",
@@ -16384,25 +16349,6 @@
         "alcohol_tax_percent": 9
       }
     }
-  },
-  {
-    "stockcode": "221556",
-    "properties": {
-      "name": "Spice Of Life 6 Pack Gift Packaging",
-      "name_clean": "Spice Of Life 6 Pack Gift Packaging",
-      "brand": "Spice of Life",
-      "size_ml": 1000,
-      "size_clean": null,
-      "percentage_raw": null,
-      "standard_drinks_raw": null,
-      "standard_drinks_clean": null,
-      "vessel": null,
-      "image_url": "221556-1.png",
-      "rating": 4.3,
-      "ibu": 20,
-      "beer_style": null
-    },
-    "pricing": {}
   },
   {
     "stockcode": "638028",
