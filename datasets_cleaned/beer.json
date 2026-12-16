@@ -1927,7 +1927,7 @@
       "standard_drinks_clean": 1.4,
       "vessel": "bottle",
       "image_url": "64866-1.png",
-      "rating": 4.5,
+      "rating": null,
       "ibu": 17.9,
       "beer_style": "Lager"
     },
@@ -3624,14 +3624,6 @@
         "alcohol_tax_cost": 0.59,
         "alcohol_tax_percent": 34
       },
-      "case_special": {
-        "total_price": 99.9,
-        "units": 48,
-        "unit_price": 2.08,
-        "cost_per_standard": 1.6,
-        "alcohol_tax_cost": 0.59,
-        "alcohol_tax_percent": 37
-      },
       "pack": {
         "total_price": 22.49,
         "units": 6,
@@ -4199,8 +4191,8 @@
       "standard_drinks_clean": 1.2,
       "vessel": "can",
       "image_url": "108779-1.png",
-      "rating": 4.2,
-      "ibu": 22,
+      "rating": null,
+      "ibu": 30,
       "beer_style": "Pale Ale"
     },
     "pricing": {
@@ -13087,6 +13079,42 @@
         "cost_per_standard": 4.16,
         "alcohol_tax_cost": 0.62,
         "alcohol_tax_percent": 15
+      }
+    }
+  },
+  {
+    "stockcode": "903313",
+    "properties": {
+      "name": "Fuller's London Pride 500mLx12",
+      "name_clean": "Fuller's London Pride 500mLx12",
+      "brand": "Fuller's",
+      "size_ml": 500,
+      "size_clean": 500,
+      "percentage_raw": 4.7,
+      "standard_drinks_raw": 1.9,
+      "standard_drinks_clean": 1.9,
+      "vessel": null,
+      "image_url": "903313-1.png",
+      "rating": 5,
+      "ibu": null,
+      "beer_style": "Ale"
+    },
+    "pricing": {
+      "case": {
+        "total_price": 81.99,
+        "units": 12,
+        "unit_price": 6.83,
+        "cost_per_standard": 3.59,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 16
+      },
+      "single": {
+        "total_price": 9.99,
+        "units": 1,
+        "unit_price": 9.99,
+        "cost_per_standard": 5.26,
+        "alcohol_tax_cost": 0.57,
+        "alcohol_tax_percent": 11
       }
     }
   },
